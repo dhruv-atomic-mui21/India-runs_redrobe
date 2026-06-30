@@ -275,7 +275,7 @@ def skill_quality_score(candidate: dict[str, Any]) -> float:
         return 0.0
 
     raw_score = 0.0
-    max_possible = 0.0
+    EXPECTED_SKILL_MASTERY = 4.0  # Equivalent to 4 required skills at Expert level
 
     # Per-skill scoring
     for skill in skills:
@@ -294,10 +294,8 @@ def skill_quality_score(candidate: dict[str, Any]) -> float:
 
         if is_required:
             weight = 1.0
-            max_possible += weight  # Maximum possible per required skill
         elif is_nice:
             weight = NICE_TO_HAVE_WEIGHT
-            max_possible += weight
         else:
             continue  # Irrelevant skill — skip
 
@@ -313,11 +311,8 @@ def skill_quality_score(candidate: dict[str, Any]) -> float:
 
         raw_score += skill_score
 
-    if max_possible == 0.0:
-        return 0.0
-
-    # Normalize. Cap at 1.0.
-    return min(1.0, raw_score / (max_possible * 1.5))  # 1.5 denominator: realistic ceiling
+    # Normalize against fixed expectation. Cap at 1.0.
+    return min(1.0, raw_score / EXPECTED_SKILL_MASTERY)
 
 
 def _match_skill_name(name: str, skill_set: set) -> bool:

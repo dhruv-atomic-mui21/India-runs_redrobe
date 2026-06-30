@@ -173,15 +173,13 @@ def get_reasoning(
     if candidate_data:
         p = candidate_data.get("profile", {})
         skills = candidate_data.get("skills", [])
-        req_skill_names = {
-            "embeddings", "faiss", "retrieval", "ranking", "python", "nlp",
-            "vector database", "elasticsearch", "qdrant", "pinecone", "weaviate",
-            "sentence-transformers", "transformers", "pytorch",
-        }
-        n_req = sum(
-            1 for s in skills
-            if any(r in s.get("name", "").lower() for r in req_skill_names)
-        )
+        from ranker.config import REQUIRED_SKILLS, NICE_TO_HAVE_SKILLS
+        all_target_skills = REQUIRED_SKILLS | NICE_TO_HAVE_SKILLS
+        n_req = 0
+        for s in skills:
+            s_name = s.get("name", "").lower()
+            if any(r in s_name for r in all_target_skills) or any(s_name in r for r in all_target_skills):
+                n_req += 1
         return REASONING_FALLBACK_TEMPLATE.format(
             title=p.get("current_title", "Unknown"),
             yoe=float(p.get("years_of_experience", 0)),

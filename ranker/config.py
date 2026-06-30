@@ -216,7 +216,7 @@ TOP_N_OUTPUT          = 100    # Final submission: top 100
 REASONING_CACHE_TOP_N = 500    # Pre-compute reasoning for top-500 (safety margin)
 REASONING_FALLBACK_TEMPLATE = (
     "{title} with {yoe:.1f} yrs exp at {company}; "
-    "{n_req} required skills matched (scored {score:.3f})."
+    "{n_req} core skills explicitly matched. Semantic profile scored {score:.3f} overall."
 )
 
 
