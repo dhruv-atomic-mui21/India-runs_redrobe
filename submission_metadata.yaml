@@ -1,0 +1,61 @@
+team_name: "your-team-name"
+
+primary_contact:
+  name: "Dhruv"
+  email: "your@email.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "Dhruv"
+    email: "your@email.com"
+    role: "ML Engineer"
+
+github_repo: "https://github.com/YOUR_USERNAME/redrob-ranker"
+sandbox_link: "https://huggingface.co/spaces/YOUR_USERNAME/redrob-ranker"
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+compute:
+  platform: "Windows 11, RTX 4050 (pre-computation) / CPU (ranking)"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.12"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: true
+  pre_computation_time_minutes: 60
+
+ai_tools_used:
+  - "Claude"
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Claude for architectural discussion and reasoning about JD signals.
+  Used Gemini (Antigravity) for code implementation and debugging.
+  All scoring weights, JD parsing, and engineering decisions are original work.
+  OpenRouter (GPT-4o-mini) used offline for pre-computing reasoning strings for top-500
+  candidates — no LLM calls made during the ranking step itself.
+
+methodology_summary: |
+  Two-phase pipeline: GPU pre-computation + CPU-only ranking step.
+
+  Pre-computation: Embed 100K candidates with BAAI/bge-base-en-v1.5 using composite
+  documents (headline + summary + career descriptions + skills). Extract 5 structured
+  feature dimensions per candidate. Generate LLM reasoning for top-500 via OpenRouter.
+
+  Ranking step: Load pre-built FAISS IndexFlatIP. Embed JD (single CPU forward pass,
+  <1s). Retrieve top-1000 by cosine similarity. Score with 5-component weighted formula:
+  semantic (30%), structured fit (25%), skill quality (20%), availability (15%),
+  credibility (10%). Apply salary multiplier and honeypot penalty. Output top-100 CSV.
+
+  Key differentiator: structured_fit_score with title classification kills keyword
+  stuffers and wrong-domain candidates. skill_quality_score weights by proficiency x
+  duration x endorsements (not raw keyword count). availability_score uses 60-day
+  exponential recency decay per JD instruction. Honeypot detector uses 6 signals.
+
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

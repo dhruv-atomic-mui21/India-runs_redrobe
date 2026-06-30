@@ -1,0 +1,3602 @@
+[
+  {
+    "candidate_id": "CAND_0074867",
+    "rank": 1,
+    "score": 0.731,
+    "reasoning": "Senior Software Engineer with 7.7 yrs exp at Stark Industries; 0 required skills matched (scored 0.731)."
+  },
+  {
+    "candidate_id": "CAND_0091534",
+    "rank": 2,
+    "score": 0.710459,
+    "reasoning": "AI Engineer with 16.6 yrs exp at Flipkart; 3 required skills matched (scored 0.710)."
+  },
+  {
+    "candidate_id": "CAND_0072754",
+    "rank": 3,
+    "score": 0.704994,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at Zoho; 0 required skills matched (scored 0.705)."
+  },
+  {
+    "candidate_id": "CAND_0099145",
+    "rank": 4,
+    "score": 0.692906,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at Unacademy; 2 required skills matched (scored 0.693)."
+  },
+  {
+    "candidate_id": "CAND_0050530",
+    "rank": 5,
+    "score": 0.668569,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Nykaa; 2 required skills matched (scored 0.669)."
+  },
+  {
+    "candidate_id": "CAND_0028134",
+    "rank": 6,
+    "score": 0.660276,
+    "reasoning": "Senior Software Engineer with 7.0 yrs exp at Zomato; 0 required skills matched (scored 0.660)."
+  },
+  {
+    "candidate_id": "CAND_0049116",
+    "rank": 7,
+    "score": 0.659546,
+    "reasoning": "Senior Data Engineer with 7.7 yrs exp at Freshworks; 0 required skills matched (scored 0.660)."
+  },
+  {
+    "candidate_id": "CAND_0017771",
+    "rank": 8,
+    "score": 0.654988,
+    "reasoning": "Senior Software Engineer with 7.8 yrs exp at Unacademy; 1 required skills matched (scored 0.655)."
+  },
+  {
+    "candidate_id": "CAND_0002559",
+    "rank": 9,
+    "score": 0.653824,
+    "reasoning": "Senior Software Engineer with 7.9 yrs exp at Mindtree; 0 required skills matched (scored 0.654)."
+  },
+  {
+    "candidate_id": "CAND_0048383",
+    "rank": 10,
+    "score": 0.652926,
+    "reasoning": "Senior Software Engineer with 6.7 yrs exp at Ola; 2 required skills matched (scored 0.653)."
+  },
+  {
+    "candidate_id": "CAND_0092460",
+    "rank": 11,
+    "score": 0.648032,
+    "reasoning": "Senior Software Engineer with 4.6 yrs exp at Hooli; 1 required skills matched (scored 0.648)."
+  },
+  {
+    "candidate_id": "CAND_0091914",
+    "rank": 12,
+    "score": 0.647987,
+    "reasoning": "Senior Software Engineer with 7.8 yrs exp at Stark Industries; 0 required skills matched (scored 0.648)."
+  },
+  {
+    "candidate_id": "CAND_0016198",
+    "rank": 13,
+    "score": 0.647618,
+    "reasoning": "Senior Data Engineer with 4.3 yrs exp at Meesho; 0 required skills matched (scored 0.648)."
+  },
+  {
+    "candidate_id": "CAND_0069810",
+    "rank": 14,
+    "score": 0.64086,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Unacademy; 1 required skills matched (scored 0.641)."
+  },
+  {
+    "candidate_id": "CAND_0018734",
+    "rank": 15,
+    "score": 0.632761,
+    "reasoning": "Senior Software Engineer with 8.0 yrs exp at Wipro; 1 required skills matched (scored 0.633)."
+  },
+  {
+    "candidate_id": "CAND_0021391",
+    "rank": 16,
+    "score": 0.629408,
+    "reasoning": "Senior Software Engineer with 7.8 yrs exp at Vedantu; 0 required skills matched (scored 0.629)."
+  },
+  {
+    "candidate_id": "CAND_0016932",
+    "rank": 17,
+    "score": 0.623723,
+    "reasoning": "Senior Software Engineer with 5.9 yrs exp at Unacademy; 0 required skills matched (scored 0.624)."
+  },
+  {
+    "candidate_id": "CAND_0013256",
+    "rank": 18,
+    "score": 0.620517,
+    "reasoning": "Senior Software Engineer with 7.2 yrs exp at Paytm; 2 required skills matched (scored 0.621)."
+  },
+  {
+    "candidate_id": "CAND_0058992",
+    "rank": 19,
+    "score": 0.616609,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at InMobi; 1 required skills matched (scored 0.617)."
+  },
+  {
+    "candidate_id": "CAND_0085851",
+    "rank": 20,
+    "score": 0.613049,
+    "reasoning": "ML Engineer with 7.0 yrs exp at Genpact AI; 3 required skills matched (scored 0.613)."
+  },
+  {
+    "candidate_id": "CAND_0035341",
+    "rank": 21,
+    "score": 0.612309,
+    "reasoning": "Senior Data Engineer with 6.4 yrs exp at Mphasis; 0 required skills matched (scored 0.612)."
+  },
+  {
+    "candidate_id": "CAND_0093470",
+    "rank": 22,
+    "score": 0.610388,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at Ola; 1 required skills matched (scored 0.610)."
+  },
+  {
+    "candidate_id": "CAND_0011687",
+    "rank": 23,
+    "score": 0.608561,
+    "reasoning": "Senior NLP Engineer with 7.8 yrs exp at Niramai; 4 required skills matched (scored 0.609)."
+  },
+  {
+    "candidate_id": "CAND_0047198",
+    "rank": 24,
+    "score": 0.601321,
+    "reasoning": "Software Engineer with 7.4 yrs exp at CRED; 0 required skills matched (scored 0.601)."
+  },
+  {
+    "candidate_id": "CAND_0058687",
+    "rank": 25,
+    "score": 0.594786,
+    "reasoning": "Senior Software Engineer with 4.9 yrs exp at Accenture; 1 required skills matched (scored 0.595)."
+  },
+  {
+    "candidate_id": "CAND_0033662",
+    "rank": 26,
+    "score": 0.593387,
+    "reasoning": "Senior Software Engineer with 7.5 yrs exp at Vedantu; 0 required skills matched (scored 0.593)."
+  },
+  {
+    "candidate_id": "CAND_0081852",
+    "rank": 27,
+    "score": 0.592897,
+    "reasoning": "Senior Data Scientist with 5.9 yrs exp at Mad Street Den; 1 required skills matched (scored 0.593)."
+  },
+  {
+    "candidate_id": "CAND_0065195",
+    "rank": 28,
+    "score": 0.591997,
+    "reasoning": "Search Engineer with 5.1 yrs exp at CRED; 3 required skills matched (scored 0.592)."
+  },
+  {
+    "candidate_id": "CAND_0093912",
+    "rank": 29,
+    "score": 0.590195,
+    "reasoning": "Senior Data Scientist with 5.3 yrs exp at Razorpay; 2 required skills matched (scored 0.590)."
+  },
+  {
+    "candidate_id": "CAND_0046064",
+    "rank": 30,
+    "score": 0.588778,
+    "reasoning": "Senior NLP Engineer with 8.9 yrs exp at Salesforce; 3 required skills matched (scored 0.589)."
+  },
+  {
+    "candidate_id": "CAND_0071974",
+    "rank": 31,
+    "score": 0.588442,
+    "reasoning": "Senior AI Engineer with 7.8 yrs exp at Netflix; 7 required skills matched (scored 0.588)."
+  },
+  {
+    "candidate_id": "CAND_0005538",
+    "rank": 32,
+    "score": 0.587479,
+    "reasoning": "Senior AI Engineer with 5.9 yrs exp at Adobe; 3 required skills matched (scored 0.587)."
+  },
+  {
+    "candidate_id": "CAND_0098846",
+    "rank": 33,
+    "score": 0.586338,
+    "reasoning": "AI Engineer with 7.6 yrs exp at upGrad; 2 required skills matched (scored 0.586)."
+  },
+  {
+    "candidate_id": "CAND_0061257",
+    "rank": 34,
+    "score": 0.58481,
+    "reasoning": "Staff Machine Learning Engineer with 8.0 yrs exp at LinkedIn; 2 required skills matched (scored 0.585)."
+  },
+  {
+    "candidate_id": "CAND_0010257",
+    "rank": 35,
+    "score": 0.584631,
+    "reasoning": "Senior Data Scientist with 6.5 yrs exp at Google; 2 required skills matched (scored 0.585)."
+  },
+  {
+    "candidate_id": "CAND_0053650",
+    "rank": 36,
+    "score": 0.582485,
+    "reasoning": "Software Engineer with 5.7 yrs exp at Cognizant; 1 required skills matched (scored 0.582)."
+  },
+  {
+    "candidate_id": "CAND_0001025",
+    "rank": 37,
+    "score": 0.581558,
+    "reasoning": "Senior Software Engineer with 7.9 yrs exp at Wayne Enterprises; 0 required skills matched (scored 0.582)."
+  },
+  {
+    "candidate_id": "CAND_0079064",
+    "rank": 38,
+    "score": 0.580825,
+    "reasoning": "Senior Data Scientist with 5.2 yrs exp at Niramai; 2 required skills matched (scored 0.581)."
+  },
+  {
+    "candidate_id": "CAND_0083490",
+    "rank": 39,
+    "score": 0.577611,
+    "reasoning": "Senior Software Engineer with 6.7 yrs exp at Vedantu; 0 required skills matched (scored 0.578)."
+  },
+  {
+    "candidate_id": "CAND_0062247",
+    "rank": 40,
+    "score": 0.576676,
+    "reasoning": "AI Engineer with 7.3 yrs exp at Google; 4 required skills matched (scored 0.577)."
+  },
+  {
+    "candidate_id": "CAND_0019480",
+    "rank": 41,
+    "score": 0.575849,
+    "reasoning": "NLP Engineer with 2.8 yrs exp at Meesho; 0 required skills matched (scored 0.576)."
+  },
+  {
+    "candidate_id": "CAND_0016691",
+    "rank": 42,
+    "score": 0.575594,
+    "reasoning": "Senior Software Engineer with 7.4 yrs exp at Dream11; 0 required skills matched (scored 0.576)."
+  },
+  {
+    "candidate_id": "CAND_0055905",
+    "rank": 43,
+    "score": 0.572582,
+    "reasoning": "Senior Machine Learning Engineer with 8.1 yrs exp at Flipkart; 5 required skills matched (scored 0.573)."
+  },
+  {
+    "candidate_id": "CAND_0005649",
+    "rank": 44,
+    "score": 0.571838,
+    "reasoning": "Senior Data Scientist with 7.4 yrs exp at Sarvam AI; 2 required skills matched (scored 0.572)."
+  },
+  {
+    "candidate_id": "CAND_0046525",
+    "rank": 45,
+    "score": 0.57111,
+    "reasoning": "Senior Machine Learning Engineer with 6.1 yrs exp at Genpact AI; 5 required skills matched (scored 0.571)."
+  },
+  {
+    "candidate_id": "CAND_0095528",
+    "rank": 46,
+    "score": 0.570391,
+    "reasoning": "Senior Data Scientist with 5.3 yrs exp at Netflix; 4 required skills matched (scored 0.570)."
+  },
+  {
+    "candidate_id": "CAND_0048718",
+    "rank": 47,
+    "score": 0.570073,
+    "reasoning": "Senior Data Engineer with 6.0 yrs exp at Pied Piper; 0 required skills matched (scored 0.570)."
+  },
+  {
+    "candidate_id": "CAND_0015578",
+    "rank": 48,
+    "score": 0.566531,
+    "reasoning": "AI Engineer with 5.4 yrs exp at Zoho; 5 required skills matched (scored 0.567)."
+  },
+  {
+    "candidate_id": "CAND_0090900",
+    "rank": 49,
+    "score": 0.566131,
+    "reasoning": "Senior Data Engineer with 11.7 yrs exp at PolicyBazaar; 0 required skills matched (scored 0.566)."
+  },
+  {
+    "candidate_id": "CAND_0011432",
+    "rank": 50,
+    "score": 0.564482,
+    "reasoning": "Senior Data Scientist with 7.6 yrs exp at Amazon; 1 required skills matched (scored 0.564)."
+  },
+  {
+    "candidate_id": "CAND_0024620",
+    "rank": 51,
+    "score": 0.563064,
+    "reasoning": "AI Engineer with 5.9 yrs exp at PharmEasy; 3 required skills matched (scored 0.563)."
+  },
+  {
+    "candidate_id": "CAND_0042029",
+    "rank": 52,
+    "score": 0.562721,
+    "reasoning": "Senior Data Scientist with 6.5 yrs exp at Flipkart; 6 required skills matched (scored 0.563)."
+  },
+  {
+    "candidate_id": "CAND_0044826",
+    "rank": 53,
+    "score": 0.561318,
+    "reasoning": "Project Manager with 13.0 yrs exp at Hooli; 0 required skills matched (scored 0.561)."
+  },
+  {
+    "candidate_id": "CAND_0086022",
+    "rank": 54,
+    "score": 0.560111,
+    "reasoning": "Senior Applied Scientist with 5.3 yrs exp at Sarvam AI; 6 required skills matched (scored 0.560)."
+  },
+  {
+    "candidate_id": "CAND_0051004",
+    "rank": 55,
+    "score": 0.559209,
+    "reasoning": "Senior Data Scientist with 4.7 yrs exp at CRED; 3 required skills matched (scored 0.559)."
+  },
+  {
+    "candidate_id": "CAND_0017337",
+    "rank": 56,
+    "score": 0.559041,
+    "reasoning": "Senior Data Engineer with 7.9 yrs exp at Flipkart; 0 required skills matched (scored 0.559)."
+  },
+  {
+    "candidate_id": "CAND_0007460",
+    "rank": 57,
+    "score": 0.55838,
+    "reasoning": "AI Engineer with 4.7 yrs exp at Salesforce; 4 required skills matched (scored 0.558)."
+  },
+  {
+    "candidate_id": "CAND_0099806",
+    "rank": 58,
+    "score": 0.558121,
+    "reasoning": "AI Engineer with 4.6 yrs exp at Mad Street Den; 6 required skills matched (scored 0.558)."
+  },
+  {
+    "candidate_id": "CAND_0047721",
+    "rank": 59,
+    "score": 0.557315,
+    "reasoning": "Senior Data Scientist with 7.0 yrs exp at Microsoft; 4 required skills matched (scored 0.557)."
+  },
+  {
+    "candidate_id": "CAND_0064904",
+    "rank": 60,
+    "score": 0.556558,
+    "reasoning": "AI Engineer with 4.9 yrs exp at LinkedIn; 5 required skills matched (scored 0.557)."
+  },
+  {
+    "candidate_id": "CAND_0036863",
+    "rank": 61,
+    "score": 0.556265,
+    "reasoning": "Senior Data Scientist with 4.3 yrs exp at upGrad; 2 required skills matched (scored 0.556)."
+  },
+  {
+    "candidate_id": "CAND_0027866",
+    "rank": 62,
+    "score": 0.553962,
+    "reasoning": "Senior Data Engineer with 8.0 yrs exp at HCL; 1 required skills matched (scored 0.554)."
+  },
+  {
+    "candidate_id": "CAND_0065878",
+    "rank": 63,
+    "score": 0.552165,
+    "reasoning": "Senior Data Scientist with 7.8 yrs exp at Niramai; 0 required skills matched (scored 0.552)."
+  },
+  {
+    "candidate_id": "CAND_0006567",
+    "rank": 64,
+    "score": 0.551399,
+    "reasoning": "Senior AI Engineer with 7.9 yrs exp at Meta; 3 required skills matched (scored 0.551)."
+  },
+  {
+    "candidate_id": "CAND_0053605",
+    "rank": 65,
+    "score": 0.550079,
+    "reasoning": "Senior Software Engineer (ML) with 6.9 yrs exp at Verloop.io; 0 required skills matched (scored 0.550)."
+  },
+  {
+    "candidate_id": "CAND_0005193",
+    "rank": 66,
+    "score": 0.548825,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at Acme Corp; 1 required skills matched (scored 0.549)."
+  },
+  {
+    "candidate_id": "CAND_0007411",
+    "rank": 67,
+    "score": 0.547704,
+    "reasoning": "Senior Machine Learning Engineer with 8.0 yrs exp at Amazon; 3 required skills matched (scored 0.548)."
+  },
+  {
+    "candidate_id": "CAND_0055992",
+    "rank": 68,
+    "score": 0.546089,
+    "reasoning": "AI Engineer with 16.9 yrs exp at CRED; 3 required skills matched (scored 0.546)."
+  },
+  {
+    "candidate_id": "CAND_0061265",
+    "rank": 69,
+    "score": 0.545577,
+    "reasoning": "Recommendation Systems Engineer with 6.6 yrs exp at Zoho; 3 required skills matched (scored 0.546)."
+  },
+  {
+    "candidate_id": "CAND_0028888",
+    "rank": 70,
+    "score": 0.545166,
+    "reasoning": "Senior Software Engineer with 7.4 yrs exp at PhonePe; 2 required skills matched (scored 0.545)."
+  },
+  {
+    "candidate_id": "CAND_0015097",
+    "rank": 71,
+    "score": 0.545016,
+    "reasoning": "Senior Software Engineer (ML) with 6.0 yrs exp at Zoho; 2 required skills matched (scored 0.545)."
+  },
+  {
+    "candidate_id": "CAND_0067866",
+    "rank": 72,
+    "score": 0.544429,
+    "reasoning": "Senior Software Engineer (ML) with 6.4 yrs exp at Tech Mahindra; 3 required skills matched (scored 0.544)."
+  },
+  {
+    "candidate_id": "CAND_0044222",
+    "rank": 73,
+    "score": 0.543971,
+    "reasoning": "AI Engineer with 7.7 yrs exp at PolicyBazaar; 4 required skills matched (scored 0.544)."
+  },
+  {
+    "candidate_id": "CAND_0057696",
+    "rank": 74,
+    "score": 0.542893,
+    "reasoning": "Senior Software Engineer with 7.6 yrs exp at InMobi; 0 required skills matched (scored 0.543)."
+  },
+  {
+    "candidate_id": "CAND_0075707",
+    "rank": 75,
+    "score": 0.542718,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Flipkart; 0 required skills matched (scored 0.543)."
+  },
+  {
+    "candidate_id": "CAND_0030031",
+    "rank": 76,
+    "score": 0.541724,
+    "reasoning": "AI Engineer with 5.7 yrs exp at Microsoft; 5 required skills matched (scored 0.542)."
+  },
+  {
+    "candidate_id": "CAND_0005488",
+    "rank": 77,
+    "score": 0.541488,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at BYJU'S; 1 required skills matched (scored 0.541)."
+  },
+  {
+    "candidate_id": "CAND_0049896",
+    "rank": 78,
+    "score": 0.540965,
+    "reasoning": "Search Engineer with 7.3 yrs exp at Unacademy; 5 required skills matched (scored 0.541)."
+  },
+  {
+    "candidate_id": "CAND_0032317",
+    "rank": 79,
+    "score": 0.538735,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at PhonePe; 1 required skills matched (scored 0.539)."
+  },
+  {
+    "candidate_id": "CAND_0090844",
+    "rank": 80,
+    "score": 0.538079,
+    "reasoning": "Senior Software Engineer with 2.9 yrs exp at Unacademy; 0 required skills matched (scored 0.538)."
+  },
+  {
+    "candidate_id": "CAND_0041568",
+    "rank": 81,
+    "score": 0.538047,
+    "reasoning": "Search Engineer with 5.2 yrs exp at Haptik; 4 required skills matched (scored 0.538)."
+  },
+  {
+    "candidate_id": "CAND_0097150",
+    "rank": 82,
+    "score": 0.537172,
+    "reasoning": "Business Analyst with 6.5 yrs exp at Hooli; 0 required skills matched (scored 0.537)."
+  },
+  {
+    "candidate_id": "CAND_0012957",
+    "rank": 83,
+    "score": 0.536374,
+    "reasoning": "Search Engineer with 4.9 yrs exp at Razorpay; 3 required skills matched (scored 0.536)."
+  },
+  {
+    "candidate_id": "CAND_0056222",
+    "rank": 84,
+    "score": 0.534104,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Swiggy; 0 required skills matched (scored 0.534)."
+  },
+  {
+    "candidate_id": "CAND_0030953",
+    "rank": 85,
+    "score": 0.533926,
+    "reasoning": "Search Engineer with 7.8 yrs exp at Nykaa; 4 required skills matched (scored 0.534)."
+  },
+  {
+    "candidate_id": "CAND_0067194",
+    "rank": 86,
+    "score": 0.533877,
+    "reasoning": "Senior Data Engineer with 7.4 yrs exp at Freshworks; 1 required skills matched (scored 0.534)."
+  },
+  {
+    "candidate_id": "CAND_0092245",
+    "rank": 87,
+    "score": 0.533705,
+    "reasoning": "Senior Data Scientist with 4.1 yrs exp at Ola; 6 required skills matched (scored 0.534)."
+  },
+  {
+    "candidate_id": "CAND_0005260",
+    "rank": 88,
+    "score": 0.533296,
+    "reasoning": "Senior NLP Engineer with 5.2 yrs exp at Netflix; 5 required skills matched (scored 0.533)."
+  },
+  {
+    "candidate_id": "CAND_0040724",
+    "rank": 89,
+    "score": 0.532917,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Cognizant; 0 required skills matched (scored 0.533)."
+  },
+  {
+    "candidate_id": "CAND_0008257",
+    "rank": 90,
+    "score": 0.530146,
+    "reasoning": "Senior Software Engineer with 4.3 yrs exp at InMobi; 1 required skills matched (scored 0.530)."
+  },
+  {
+    "candidate_id": "CAND_0022939",
+    "rank": 91,
+    "score": 0.52962,
+    "reasoning": "Project Manager with 7.1 yrs exp at Wipro; 0 required skills matched (scored 0.530)."
+  },
+  {
+    "candidate_id": "CAND_0043125",
+    "rank": 92,
+    "score": 0.528224,
+    "reasoning": "Senior Software Engineer (ML) with 5.3 yrs exp at Rephrase.ai; 2 required skills matched (scored 0.528)."
+  },
+  {
+    "candidate_id": "CAND_0076251",
+    "rank": 93,
+    "score": 0.527588,
+    "reasoning": "Search Engineer with 7.6 yrs exp at Haptik; 3 required skills matched (scored 0.528)."
+  },
+  {
+    "candidate_id": "CAND_0082086",
+    "rank": 94,
+    "score": 0.526725,
+    "reasoning": "Senior Software Engineer (ML) with 6.0 yrs exp at Razorpay; 3 required skills matched (scored 0.527)."
+  },
+  {
+    "candidate_id": "CAND_0056993",
+    "rank": 95,
+    "score": 0.526688,
+    "reasoning": "Senior Data Engineer with 6.1 yrs exp at TCS; 1 required skills matched (scored 0.527)."
+  },
+  {
+    "candidate_id": "CAND_0090234",
+    "rank": 96,
+    "score": 0.525517,
+    "reasoning": "Senior Software Engineer with 4.3 yrs exp at Wayne Enterprises; 1 required skills matched (scored 0.526)."
+  },
+  {
+    "candidate_id": "CAND_0040209",
+    "rank": 97,
+    "score": 0.5248,
+    "reasoning": "Senior Software Engineer with 7.7 yrs exp at PhonePe; 1 required skills matched (scored 0.525)."
+  },
+  {
+    "candidate_id": "CAND_0049525",
+    "rank": 98,
+    "score": 0.524572,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Vedantu; 0 required skills matched (scored 0.525)."
+  },
+  {
+    "candidate_id": "CAND_0080465",
+    "rank": 99,
+    "score": 0.524566,
+    "reasoning": "ML Engineer with 4.2 yrs exp at Meesho; 1 required skills matched (scored 0.525)."
+  },
+  {
+    "candidate_id": "CAND_0055207",
+    "rank": 100,
+    "score": 0.524393,
+    "reasoning": "Mechanical Engineer with 6.6 yrs exp at Hooli; 0 required skills matched (scored 0.524)."
+  },
+  {
+    "candidate_id": "CAND_0018489",
+    "rank": 101,
+    "score": 0.524258,
+    "reasoning": "Mechanical Engineer with 5.5 yrs exp at Initech; 0 required skills matched (scored 0.524)."
+  },
+  {
+    "candidate_id": "CAND_0052120",
+    "rank": 102,
+    "score": 0.523729,
+    "reasoning": "Operations Manager with 7.1 yrs exp at Hooli; 0 required skills matched (scored 0.524)."
+  },
+  {
+    "candidate_id": "CAND_0059795",
+    "rank": 103,
+    "score": 0.523375,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at Locobuzz; 2 required skills matched (scored 0.523)."
+  },
+  {
+    "candidate_id": "CAND_0070485",
+    "rank": 104,
+    "score": 0.522995,
+    "reasoning": "Search Engineer with 6.4 yrs exp at Saarthi.ai; 2 required skills matched (scored 0.523)."
+  },
+  {
+    "candidate_id": "CAND_0094759",
+    "rank": 105,
+    "score": 0.522914,
+    "reasoning": "Lead AI Engineer with 8.6 yrs exp at Meta; 5 required skills matched (scored 0.523)."
+  },
+  {
+    "candidate_id": "CAND_0000859",
+    "rank": 106,
+    "score": 0.521844,
+    "reasoning": "Senior Software Engineer with 5.9 yrs exp at Vedantu; 1 required skills matched (scored 0.522)."
+  },
+  {
+    "candidate_id": "CAND_0019143",
+    "rank": 107,
+    "score": 0.521118,
+    "reasoning": "Senior Software Engineer with 4.7 yrs exp at Stark Industries; 0 required skills matched (scored 0.521)."
+  },
+  {
+    "candidate_id": "CAND_0085222",
+    "rank": 108,
+    "score": 0.520073,
+    "reasoning": "Senior Software Engineer with 5.6 yrs exp at Nykaa; 1 required skills matched (scored 0.520)."
+  },
+  {
+    "candidate_id": "CAND_0093763",
+    "rank": 109,
+    "score": 0.519893,
+    "reasoning": "Senior Software Engineer (ML) with 5.0 yrs exp at Swiggy; 3 required skills matched (scored 0.520)."
+  },
+  {
+    "candidate_id": "CAND_0045778",
+    "rank": 110,
+    "score": 0.518873,
+    "reasoning": "Senior Software Engineer (ML) with 4.4 yrs exp at PhonePe; 1 required skills matched (scored 0.519)."
+  },
+  {
+    "candidate_id": "CAND_0046703",
+    "rank": 111,
+    "score": 0.518839,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at Cognizant; 2 required skills matched (scored 0.519)."
+  },
+  {
+    "candidate_id": "CAND_0015657",
+    "rank": 112,
+    "score": 0.518543,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Zoho; 0 required skills matched (scored 0.519)."
+  },
+  {
+    "candidate_id": "CAND_0095488",
+    "rank": 113,
+    "score": 0.51631,
+    "reasoning": "Senior Data Engineer with 5.6 yrs exp at InMobi; 0 required skills matched (scored 0.516)."
+  },
+  {
+    "candidate_id": "CAND_0012459",
+    "rank": 114,
+    "score": 0.516158,
+    "reasoning": "Senior Software Engineer with 6.6 yrs exp at Meesho; 1 required skills matched (scored 0.516)."
+  },
+  {
+    "candidate_id": "CAND_0059017",
+    "rank": 115,
+    "score": 0.516112,
+    "reasoning": "AI Research Engineer with 6.8 yrs exp at PhonePe; 3 required skills matched (scored 0.516)."
+  },
+  {
+    "candidate_id": "CAND_0011293",
+    "rank": 116,
+    "score": 0.515977,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at BYJU'S; 1 required skills matched (scored 0.516)."
+  },
+  {
+    "candidate_id": "CAND_0025406",
+    "rank": 117,
+    "score": 0.515938,
+    "reasoning": "HR Manager with 7.7 yrs exp at TCS; 0 required skills matched (scored 0.516)."
+  },
+  {
+    "candidate_id": "CAND_0059982",
+    "rank": 118,
+    "score": 0.51536,
+    "reasoning": "Project Manager with 8.5 yrs exp at Wipro; 0 required skills matched (scored 0.515)."
+  },
+  {
+    "candidate_id": "CAND_0078116",
+    "rank": 119,
+    "score": 0.51532,
+    "reasoning": "Sales Executive with 7.7 yrs exp at Hooli; 0 required skills matched (scored 0.515)."
+  },
+  {
+    "candidate_id": "CAND_0080344",
+    "rank": 120,
+    "score": 0.514318,
+    "reasoning": "Senior Software Engineer (ML) with 4.9 yrs exp at Zoho; 2 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0073525",
+    "rank": 121,
+    "score": 0.5142,
+    "reasoning": "Senior Software Engineer with 2.8 yrs exp at BYJU'S; 1 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0072768",
+    "rank": 122,
+    "score": 0.514173,
+    "reasoning": "Senior Software Engineer (ML) with 3.9 yrs exp at Niramai; 3 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0076949",
+    "rank": 123,
+    "score": 0.513977,
+    "reasoning": "Senior Software Engineer with 6.0 yrs exp at Mindtree; 1 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0039221",
+    "rank": 124,
+    "score": 0.513886,
+    "reasoning": "Senior Software Engineer with 3.5 yrs exp at Flipkart; 0 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0099240",
+    "rank": 125,
+    "score": 0.513696,
+    "reasoning": "Senior Software Engineer with 2.9 yrs exp at Flipkart; 0 required skills matched (scored 0.514)."
+  },
+  {
+    "candidate_id": "CAND_0095042",
+    "rank": 126,
+    "score": 0.51292,
+    "reasoning": "Senior Software Engineer (ML) with 5.1 yrs exp at BYJU'S; 0 required skills matched (scored 0.513)."
+  },
+  {
+    "candidate_id": "CAND_0060835",
+    "rank": 127,
+    "score": 0.512795,
+    "reasoning": "Senior Software Engineer (ML) with 6.6 yrs exp at Sarvam AI; 5 required skills matched (scored 0.513)."
+  },
+  {
+    "candidate_id": "CAND_0056194",
+    "rank": 128,
+    "score": 0.512716,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at PolicyBazaar; 2 required skills matched (scored 0.513)."
+  },
+  {
+    "candidate_id": "CAND_0009236",
+    "rank": 129,
+    "score": 0.512344,
+    "reasoning": "AI Specialist with 6.3 yrs exp at Vedantu; 1 required skills matched (scored 0.512)."
+  },
+  {
+    "candidate_id": "CAND_0071321",
+    "rank": 130,
+    "score": 0.512174,
+    "reasoning": "Senior Software Engineer with 6.4 yrs exp at Meesho; 2 required skills matched (scored 0.512)."
+  },
+  {
+    "candidate_id": "CAND_0046625",
+    "rank": 131,
+    "score": 0.511431,
+    "reasoning": "Senior Software Engineer with 7.3 yrs exp at Freshworks; 1 required skills matched (scored 0.511)."
+  },
+  {
+    "candidate_id": "CAND_0065786",
+    "rank": 132,
+    "score": 0.510853,
+    "reasoning": "AI Specialist with 4.9 yrs exp at Swiggy; 2 required skills matched (scored 0.511)."
+  },
+  {
+    "candidate_id": "CAND_0015676",
+    "rank": 133,
+    "score": 0.510371,
+    "reasoning": "Project Manager with 6.5 yrs exp at Initech; 0 required skills matched (scored 0.510)."
+  },
+  {
+    "candidate_id": "CAND_0025882",
+    "rank": 134,
+    "score": 0.509987,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at Freshworks; 1 required skills matched (scored 0.510)."
+  },
+  {
+    "candidate_id": "CAND_0073007",
+    "rank": 135,
+    "score": 0.509311,
+    "reasoning": "AI Specialist with 5.8 yrs exp at Aganitha; 3 required skills matched (scored 0.509)."
+  },
+  {
+    "candidate_id": "CAND_0051936",
+    "rank": 136,
+    "score": 0.509249,
+    "reasoning": "AI Research Engineer with 3.9 yrs exp at Observe.AI; 2 required skills matched (scored 0.509)."
+  },
+  {
+    "candidate_id": "CAND_0054859",
+    "rank": 137,
+    "score": 0.508905,
+    "reasoning": "Senior Software Engineer (ML) with 6.9 yrs exp at Ola; 2 required skills matched (scored 0.509)."
+  },
+  {
+    "candidate_id": "CAND_0087783",
+    "rank": 138,
+    "score": 0.508644,
+    "reasoning": "Senior Software Engineer (ML) with 6.7 yrs exp at Meesho; 2 required skills matched (scored 0.509)."
+  },
+  {
+    "candidate_id": "CAND_0046621",
+    "rank": 139,
+    "score": 0.508203,
+    "reasoning": "AI Research Engineer with 6.6 yrs exp at upGrad; 2 required skills matched (scored 0.508)."
+  },
+  {
+    "candidate_id": "CAND_0005269",
+    "rank": 140,
+    "score": 0.507952,
+    "reasoning": "Senior Software Engineer (ML) with 6.1 yrs exp at Sarvam AI; 5 required skills matched (scored 0.508)."
+  },
+  {
+    "candidate_id": "CAND_0008677",
+    "rank": 141,
+    "score": 0.507838,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at PolicyBazaar; 2 required skills matched (scored 0.508)."
+  },
+  {
+    "candidate_id": "CAND_0067041",
+    "rank": 142,
+    "score": 0.507728,
+    "reasoning": "Data Scientist with 6.9 yrs exp at Saarthi.ai; 3 required skills matched (scored 0.508)."
+  },
+  {
+    "candidate_id": "CAND_0036484",
+    "rank": 143,
+    "score": 0.506732,
+    "reasoning": "AI Research Engineer with 5.7 yrs exp at InMobi; 1 required skills matched (scored 0.507)."
+  },
+  {
+    "candidate_id": "CAND_0015967",
+    "rank": 144,
+    "score": 0.506671,
+    "reasoning": "Senior Software Engineer (ML) with 5.4 yrs exp at Razorpay; 2 required skills matched (scored 0.507)."
+  },
+  {
+    "candidate_id": "CAND_0017090",
+    "rank": 145,
+    "score": 0.506469,
+    "reasoning": "Senior Software Engineer (ML) with 5.5 yrs exp at Paytm; 2 required skills matched (scored 0.506)."
+  },
+  {
+    "candidate_id": "CAND_0052289",
+    "rank": 146,
+    "score": 0.506204,
+    "reasoning": "Senior Software Engineer with 6.9 yrs exp at Accenture; 1 required skills matched (scored 0.506)."
+  },
+  {
+    "candidate_id": "CAND_0061175",
+    "rank": 147,
+    "score": 0.506199,
+    "reasoning": "AI Research Engineer with 6.7 yrs exp at Haptik; 3 required skills matched (scored 0.506)."
+  },
+  {
+    "candidate_id": "CAND_0072229",
+    "rank": 148,
+    "score": 0.506124,
+    "reasoning": "Senior Software Engineer with 6.0 yrs exp at Cognizant; 0 required skills matched (scored 0.506)."
+  },
+  {
+    "candidate_id": "CAND_0098080",
+    "rank": 149,
+    "score": 0.505448,
+    "reasoning": "Mechanical Engineer with 7.8 yrs exp at Hooli; 0 required skills matched (scored 0.505)."
+  },
+  {
+    "candidate_id": "CAND_0048939",
+    "rank": 150,
+    "score": 0.504749,
+    "reasoning": "QA Engineer with 7.1 yrs exp at Accenture; 0 required skills matched (scored 0.505)."
+  },
+  {
+    "candidate_id": "CAND_0067828",
+    "rank": 151,
+    "score": 0.504259,
+    "reasoning": "Senior Software Engineer with 4.8 yrs exp at Mindtree; 1 required skills matched (scored 0.504)."
+  },
+  {
+    "candidate_id": "CAND_0045286",
+    "rank": 152,
+    "score": 0.504134,
+    "reasoning": "Senior Software Engineer with 3.9 yrs exp at Ola; 0 required skills matched (scored 0.504)."
+  },
+  {
+    "candidate_id": "CAND_0070525",
+    "rank": 153,
+    "score": 0.503883,
+    "reasoning": "Senior Software Engineer (ML) with 5.4 yrs exp at Mad Street Den; 2 required skills matched (scored 0.504)."
+  },
+  {
+    "candidate_id": "CAND_0009044",
+    "rank": 154,
+    "score": 0.503506,
+    "reasoning": "Senior Data Engineer with 3.1 yrs exp at Freshworks; 0 required skills matched (scored 0.504)."
+  },
+  {
+    "candidate_id": "CAND_0054318",
+    "rank": 155,
+    "score": 0.503441,
+    "reasoning": "AI Research Engineer with 3.5 yrs exp at BYJU'S; 4 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0040324",
+    "rank": 156,
+    "score": 0.503181,
+    "reasoning": "Senior Data Engineer with 5.0 yrs exp at Zoho; 1 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0098628",
+    "rank": 157,
+    "score": 0.50306,
+    "reasoning": "Senior Software Engineer with 3.4 yrs exp at Flipkart; 1 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0031757",
+    "rank": 158,
+    "score": 0.502993,
+    "reasoning": "Senior Data Engineer with 6.3 yrs exp at Dunder Mifflin; 0 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0071614",
+    "rank": 159,
+    "score": 0.502992,
+    "reasoning": "Customer Support with 5.7 yrs exp at Pied Piper; 0 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0096801",
+    "rank": 160,
+    "score": 0.502915,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at CRED; 2 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0000944",
+    "rank": 161,
+    "score": 0.50281,
+    "reasoning": "Senior Software Engineer with 4.1 yrs exp at Accenture; 0 required skills matched (scored 0.503)."
+  },
+  {
+    "candidate_id": "CAND_0034265",
+    "rank": 162,
+    "score": 0.501985,
+    "reasoning": "Senior Software Engineer with 4.6 yrs exp at Mindtree; 0 required skills matched (scored 0.502)."
+  },
+  {
+    "candidate_id": "CAND_0004402",
+    "rank": 163,
+    "score": 0.501719,
+    "reasoning": "AI Research Engineer with 6.0 yrs exp at Yellow.ai; 3 required skills matched (scored 0.502)."
+  },
+  {
+    "candidate_id": "CAND_0046313",
+    "rank": 164,
+    "score": 0.50155,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at Flipkart; 0 required skills matched (scored 0.502)."
+  },
+  {
+    "candidate_id": "CAND_0049978",
+    "rank": 165,
+    "score": 0.501476,
+    "reasoning": "Senior Software Engineer (ML) with 6.6 yrs exp at Sarvam AI; 4 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0057992",
+    "rank": 166,
+    "score": 0.501469,
+    "reasoning": "Senior Software Engineer with 4.8 yrs exp at Unacademy; 1 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0098952",
+    "rank": 167,
+    "score": 0.501257,
+    "reasoning": "AI Research Engineer with 5.5 yrs exp at CRED; 2 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0019856",
+    "rank": 168,
+    "score": 0.501217,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Ola; 2 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0034635",
+    "rank": 169,
+    "score": 0.500951,
+    "reasoning": "Business Analyst with 6.7 yrs exp at Hooli; 0 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0037329",
+    "rank": 170,
+    "score": 0.500941,
+    "reasoning": "Senior Software Engineer with 7.4 yrs exp at Wayne Enterprises; 1 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0018888",
+    "rank": 171,
+    "score": 0.500877,
+    "reasoning": "AI Research Engineer with 6.5 yrs exp at Razorpay; 2 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0094251",
+    "rank": 172,
+    "score": 0.50074,
+    "reasoning": "Senior Software Engineer with 7.2 yrs exp at Paytm; 0 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0050928",
+    "rank": 173,
+    "score": 0.500551,
+    "reasoning": "Senior Software Engineer with 7.3 yrs exp at TCS; 1 required skills matched (scored 0.501)."
+  },
+  {
+    "candidate_id": "CAND_0060257",
+    "rank": 174,
+    "score": 0.500395,
+    "reasoning": "AI Specialist with 5.8 yrs exp at Paytm; 1 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0087006",
+    "rank": 175,
+    "score": 0.500333,
+    "reasoning": "Senior Software Engineer (ML) with 5.7 yrs exp at Saarthi.ai; 2 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0072263",
+    "rank": 176,
+    "score": 0.500136,
+    "reasoning": "Senior Software Engineer (ML) with 6.7 yrs exp at Infosys; 1 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0077261",
+    "rank": 177,
+    "score": 0.500081,
+    "reasoning": "AI Specialist with 5.7 yrs exp at Meesho; 1 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0058146",
+    "rank": 178,
+    "score": 0.500075,
+    "reasoning": "AI Research Engineer with 5.1 yrs exp at PolicyBazaar; 3 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0026953",
+    "rank": 179,
+    "score": 0.500052,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at Unacademy; 0 required skills matched (scored 0.500)."
+  },
+  {
+    "candidate_id": "CAND_0072020",
+    "rank": 180,
+    "score": 0.499346,
+    "reasoning": "Senior Software Engineer (ML) with 6.1 yrs exp at Freshworks; 1 required skills matched (scored 0.499)."
+  },
+  {
+    "candidate_id": "CAND_0082262",
+    "rank": 181,
+    "score": 0.499332,
+    "reasoning": "Senior Software Engineer (ML) with 5.9 yrs exp at Wipro; 3 required skills matched (scored 0.499)."
+  },
+  {
+    "candidate_id": "CAND_0088441",
+    "rank": 182,
+    "score": 0.499125,
+    "reasoning": "AI Specialist with 6.5 yrs exp at Sarvam AI; 2 required skills matched (scored 0.499)."
+  },
+  {
+    "candidate_id": "CAND_0017590",
+    "rank": 183,
+    "score": 0.498514,
+    "reasoning": "AI Research Engineer with 5.1 yrs exp at Genpact AI; 5 required skills matched (scored 0.499)."
+  },
+  {
+    "candidate_id": "CAND_0056906",
+    "rank": 184,
+    "score": 0.497897,
+    "reasoning": "Senior Software Engineer with 3.4 yrs exp at Capgemini; 0 required skills matched (scored 0.498)."
+  },
+  {
+    "candidate_id": "CAND_0007008",
+    "rank": 185,
+    "score": 0.497742,
+    "reasoning": "Senior Software Engineer (ML) with 3.7 yrs exp at Genpact AI; 1 required skills matched (scored 0.498)."
+  },
+  {
+    "candidate_id": "CAND_0092170",
+    "rank": 186,
+    "score": 0.497506,
+    "reasoning": "Senior Software Engineer with 7.2 yrs exp at Dream11; 1 required skills matched (scored 0.498)."
+  },
+  {
+    "candidate_id": "CAND_0093401",
+    "rank": 187,
+    "score": 0.497041,
+    "reasoning": "AI Specialist with 6.0 yrs exp at Haptik; 2 required skills matched (scored 0.497)."
+  },
+  {
+    "candidate_id": "CAND_0066385",
+    "rank": 188,
+    "score": 0.496867,
+    "reasoning": "Customer Support with 5.1 yrs exp at Hooli; 0 required skills matched (scored 0.497)."
+  },
+  {
+    "candidate_id": "CAND_0033179",
+    "rank": 189,
+    "score": 0.496854,
+    "reasoning": "AI Research Engineer with 6.9 yrs exp at Wipro; 3 required skills matched (scored 0.497)."
+  },
+  {
+    "candidate_id": "CAND_0019880",
+    "rank": 190,
+    "score": 0.496499,
+    "reasoning": "AI Specialist with 5.7 yrs exp at Aganitha; 2 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0076391",
+    "rank": 191,
+    "score": 0.49642,
+    "reasoning": "Senior Data Engineer with 5.3 yrs exp at CRED; 1 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0059024",
+    "rank": 192,
+    "score": 0.496316,
+    "reasoning": "Senior Software Engineer with 7.4 yrs exp at Meesho; 0 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0068410",
+    "rank": 193,
+    "score": 0.496224,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at Unacademy; 1 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0002770",
+    "rank": 194,
+    "score": 0.496075,
+    "reasoning": "AI Research Engineer with 5.7 yrs exp at Wipro; 1 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0020017",
+    "rank": 195,
+    "score": 0.496045,
+    "reasoning": "Senior Software Engineer with 7.0 yrs exp at Unacademy; 1 required skills matched (scored 0.496)."
+  },
+  {
+    "candidate_id": "CAND_0061624",
+    "rank": 196,
+    "score": 0.495479,
+    "reasoning": "HR Manager with 6.4 yrs exp at Initech; 0 required skills matched (scored 0.495)."
+  },
+  {
+    "candidate_id": "CAND_0021491",
+    "rank": 197,
+    "score": 0.495428,
+    "reasoning": "AI Research Engineer with 6.1 yrs exp at Wysa; 3 required skills matched (scored 0.495)."
+  },
+  {
+    "candidate_id": "CAND_0054271",
+    "rank": 198,
+    "score": 0.495308,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at Verloop.io; 2 required skills matched (scored 0.495)."
+  },
+  {
+    "candidate_id": "CAND_0051692",
+    "rank": 199,
+    "score": 0.495011,
+    "reasoning": "Senior Software Engineer (ML) with 3.4 yrs exp at Unacademy; 2 required skills matched (scored 0.495)."
+  },
+  {
+    "candidate_id": "CAND_0023541",
+    "rank": 200,
+    "score": 0.494589,
+    "reasoning": "AI Specialist with 5.0 yrs exp at Sarvam AI; 4 required skills matched (scored 0.495)."
+  },
+  {
+    "candidate_id": "CAND_0040231",
+    "rank": 201,
+    "score": 0.494454,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Mindtree; 0 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0035879",
+    "rank": 202,
+    "score": 0.494287,
+    "reasoning": "AI Research Engineer with 4.5 yrs exp at Krutrim; 3 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0016432",
+    "rank": 203,
+    "score": 0.494203,
+    "reasoning": "AI Research Engineer with 4.6 yrs exp at Meesho; 4 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0019288",
+    "rank": 204,
+    "score": 0.494147,
+    "reasoning": "AI Research Engineer with 5.7 yrs exp at Paytm; 2 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0022523",
+    "rank": 205,
+    "score": 0.494105,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Swiggy; 0 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0075715",
+    "rank": 206,
+    "score": 0.493848,
+    "reasoning": "Data Scientist with 3.5 yrs exp at Sarvam AI; 4 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0003130",
+    "rank": 207,
+    "score": 0.493841,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Pied Piper; 1 required skills matched (scored 0.494)."
+  },
+  {
+    "candidate_id": "CAND_0019504",
+    "rank": 208,
+    "score": 0.493179,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Flipkart; 1 required skills matched (scored 0.493)."
+  },
+  {
+    "candidate_id": "CAND_0018080",
+    "rank": 209,
+    "score": 0.493176,
+    "reasoning": "Senior Data Engineer with 5.2 yrs exp at BYJU'S; 0 required skills matched (scored 0.493)."
+  },
+  {
+    "candidate_id": "CAND_0010541",
+    "rank": 210,
+    "score": 0.492975,
+    "reasoning": "AI Research Engineer with 6.2 yrs exp at Wysa; 5 required skills matched (scored 0.493)."
+  },
+  {
+    "candidate_id": "CAND_0056840",
+    "rank": 211,
+    "score": 0.491773,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at Dream11; 1 required skills matched (scored 0.492)."
+  },
+  {
+    "candidate_id": "CAND_0030880",
+    "rank": 212,
+    "score": 0.491638,
+    "reasoning": "Senior Software Engineer with 2.4 yrs exp at Flipkart; 0 required skills matched (scored 0.492)."
+  },
+  {
+    "candidate_id": "CAND_0025391",
+    "rank": 213,
+    "score": 0.4915,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at Accenture; 0 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0012004",
+    "rank": 214,
+    "score": 0.491148,
+    "reasoning": "Senior Data Engineer with 4.5 yrs exp at Dunder Mifflin; 1 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0062413",
+    "rank": 215,
+    "score": 0.49111,
+    "reasoning": "AI Research Engineer with 6.6 yrs exp at upGrad; 1 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0032690",
+    "rank": 216,
+    "score": 0.490994,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Pied Piper; 0 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0014825",
+    "rank": 217,
+    "score": 0.490562,
+    "reasoning": "Senior Software Engineer with 2.0 yrs exp at upGrad; 0 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0001492",
+    "rank": 218,
+    "score": 0.490537,
+    "reasoning": "HR Manager with 7.4 yrs exp at Infosys; 0 required skills matched (scored 0.491)."
+  },
+  {
+    "candidate_id": "CAND_0052201",
+    "rank": 219,
+    "score": 0.490198,
+    "reasoning": "Senior Software Engineer with 5.9 yrs exp at InMobi; 1 required skills matched (scored 0.490)."
+  },
+  {
+    "candidate_id": "CAND_0072784",
+    "rank": 220,
+    "score": 0.489921,
+    "reasoning": "AI Specialist with 3.4 yrs exp at Zoho; 1 required skills matched (scored 0.490)."
+  },
+  {
+    "candidate_id": "CAND_0005311",
+    "rank": 221,
+    "score": 0.489882,
+    "reasoning": "AI Research Engineer with 5.7 yrs exp at Aganitha; 2 required skills matched (scored 0.490)."
+  },
+  {
+    "candidate_id": "CAND_0012234",
+    "rank": 222,
+    "score": 0.489848,
+    "reasoning": "HR Manager with 11.4 yrs exp at Hooli; 0 required skills matched (scored 0.490)."
+  },
+  {
+    "candidate_id": "CAND_0054791",
+    "rank": 223,
+    "score": 0.489727,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Acme Corp; 1 required skills matched (scored 0.490)."
+  },
+  {
+    "candidate_id": "CAND_0000969",
+    "rank": 224,
+    "score": 0.488652,
+    "reasoning": "AI Specialist with 5.5 yrs exp at Vedantu; 2 required skills matched (scored 0.489)."
+  },
+  {
+    "candidate_id": "CAND_0029135",
+    "rank": 225,
+    "score": 0.488485,
+    "reasoning": "AI Specialist with 5.8 yrs exp at Meesho; 2 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0095741",
+    "rank": 226,
+    "score": 0.488414,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Infosys; 1 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0042690",
+    "rank": 227,
+    "score": 0.488267,
+    "reasoning": "Senior Software Engineer (ML) with 6.3 yrs exp at Niramai; 0 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0007631",
+    "rank": 228,
+    "score": 0.48819,
+    "reasoning": "AI Specialist with 5.2 yrs exp at Saarthi.ai; 1 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0051466",
+    "rank": 229,
+    "score": 0.488137,
+    "reasoning": "AI Research Engineer with 5.3 yrs exp at Niramai; 4 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0092651",
+    "rank": 230,
+    "score": 0.48793,
+    "reasoning": "Senior Software Engineer with 3.0 yrs exp at Pied Piper; 2 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0087841",
+    "rank": 231,
+    "score": 0.487881,
+    "reasoning": "Senior Software Engineer (ML) with 3.7 yrs exp at Razorpay; 2 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0044576",
+    "rank": 232,
+    "score": 0.487857,
+    "reasoning": "Senior Software Engineer (ML) with 5.4 yrs exp at HCL; 0 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0069773",
+    "rank": 233,
+    "score": 0.487837,
+    "reasoning": "AI Research Engineer with 6.0 yrs exp at Nykaa; 2 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0011759",
+    "rank": 234,
+    "score": 0.487783,
+    "reasoning": "Senior Software Engineer with 6.7 yrs exp at Paytm; 1 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0054870",
+    "rank": 235,
+    "score": 0.487564,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Flipkart; 1 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0079758",
+    "rank": 236,
+    "score": 0.487523,
+    "reasoning": "Senior Software Engineer with 4.9 yrs exp at Pied Piper; 0 required skills matched (scored 0.488)."
+  },
+  {
+    "candidate_id": "CAND_0040946",
+    "rank": 237,
+    "score": 0.487421,
+    "reasoning": "AI Research Engineer with 6.0 yrs exp at TCS; 3 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0051133",
+    "rank": 238,
+    "score": 0.487373,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Hooli; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0054882",
+    "rank": 239,
+    "score": 0.48737,
+    "reasoning": "Senior Software Engineer with 5.2 yrs exp at Wipro; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0002743",
+    "rank": 240,
+    "score": 0.487262,
+    "reasoning": "Senior Software Engineer with 5.7 yrs exp at Accenture; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0052712",
+    "rank": 241,
+    "score": 0.487256,
+    "reasoning": "AI Research Engineer with 3.1 yrs exp at Verloop.io; 3 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0061696",
+    "rank": 242,
+    "score": 0.487234,
+    "reasoning": "Senior Software Engineer (ML) with 3.5 yrs exp at Glance; 3 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0057927",
+    "rank": 243,
+    "score": 0.487172,
+    "reasoning": "Senior Software Engineer with 7.3 yrs exp at Swiggy; 0 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0069261",
+    "rank": 244,
+    "score": 0.487035,
+    "reasoning": "Senior Data Engineer with 4.1 yrs exp at Dunder Mifflin; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0076412",
+    "rank": 245,
+    "score": 0.487027,
+    "reasoning": "AI Research Engineer with 5.8 yrs exp at Wysa; 3 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0069248",
+    "rank": 246,
+    "score": 0.487023,
+    "reasoning": "AI Research Engineer with 5.4 yrs exp at Unacademy; 1 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0090816",
+    "rank": 247,
+    "score": 0.486672,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Zomato; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0052006",
+    "rank": 248,
+    "score": 0.48667,
+    "reasoning": "HR Manager with 8.3 yrs exp at Initech; 0 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0094292",
+    "rank": 249,
+    "score": 0.486557,
+    "reasoning": "AI Specialist with 6.5 yrs exp at Vedantu; 2 required skills matched (scored 0.487)."
+  },
+  {
+    "candidate_id": "CAND_0084391",
+    "rank": 250,
+    "score": 0.486499,
+    "reasoning": "AI Research Engineer with 3.5 yrs exp at HCL; 1 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0011487",
+    "rank": 251,
+    "score": 0.486296,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at Nykaa; 1 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0007873",
+    "rank": 252,
+    "score": 0.485896,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at InMobi; 2 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0001930",
+    "rank": 253,
+    "score": 0.485785,
+    "reasoning": "Senior Software Engineer (ML) with 6.9 yrs exp at Dream11; 2 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0013097",
+    "rank": 254,
+    "score": 0.485748,
+    "reasoning": "Senior Software Engineer with 6.3 yrs exp at Meesho; 0 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0016923",
+    "rank": 255,
+    "score": 0.485676,
+    "reasoning": "Senior Data Engineer with 7.4 yrs exp at Cognizant; 0 required skills matched (scored 0.486)."
+  },
+  {
+    "candidate_id": "CAND_0091291",
+    "rank": 256,
+    "score": 0.485475,
+    "reasoning": "Sales Executive with 10.2 yrs exp at TCS; 0 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0000422",
+    "rank": 257,
+    "score": 0.485414,
+    "reasoning": "AI Research Engineer with 6.3 yrs exp at Haptik; 1 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0091229",
+    "rank": 258,
+    "score": 0.485278,
+    "reasoning": "Senior Software Engineer (ML) with 7.0 yrs exp at Niramai; 3 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0087744",
+    "rank": 259,
+    "score": 0.485278,
+    "reasoning": "Senior Software Engineer (ML) with 3.9 yrs exp at Niramai; 4 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0028884",
+    "rank": 260,
+    "score": 0.485139,
+    "reasoning": "HR Manager with 5.2 yrs exp at Hooli; 0 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0002344",
+    "rank": 261,
+    "score": 0.48467,
+    "reasoning": "Senior Software Engineer (ML) with 4.7 yrs exp at upGrad; 4 required skills matched (scored 0.485)."
+  },
+  {
+    "candidate_id": "CAND_0051240",
+    "rank": 262,
+    "score": 0.484332,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at BYJU'S; 1 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0001608",
+    "rank": 263,
+    "score": 0.484315,
+    "reasoning": "Senior Software Engineer (ML) with 4.1 yrs exp at Razorpay; 0 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0002637",
+    "rank": 264,
+    "score": 0.484315,
+    "reasoning": "Senior Software Engineer with 4.4 yrs exp at PhonePe; 2 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0089495",
+    "rank": 265,
+    "score": 0.484035,
+    "reasoning": "Senior Software Engineer (ML) with 4.3 yrs exp at Swiggy; 4 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0095972",
+    "rank": 266,
+    "score": 0.483941,
+    "reasoning": "Senior Data Engineer with 6.2 yrs exp at Meesho; 2 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0004555",
+    "rank": 267,
+    "score": 0.483589,
+    "reasoning": "Senior Software Engineer (ML) with 5.0 yrs exp at Dream11; 1 required skills matched (scored 0.484)."
+  },
+  {
+    "candidate_id": "CAND_0070998",
+    "rank": 268,
+    "score": 0.483391,
+    "reasoning": "Senior Software Engineer with 3.6 yrs exp at Mindtree; 1 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0032652",
+    "rank": 269,
+    "score": 0.483338,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at Vedantu; 1 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0075043",
+    "rank": 270,
+    "score": 0.483257,
+    "reasoning": "Senior Software Engineer with 3.5 yrs exp at Infosys; 1 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0099421",
+    "rank": 271,
+    "score": 0.483201,
+    "reasoning": "Customer Support with 7.8 yrs exp at Globex Inc; 4 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0033549",
+    "rank": 272,
+    "score": 0.483147,
+    "reasoning": "Senior Software Engineer with 4.1 yrs exp at BYJU'S; 2 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0023751",
+    "rank": 273,
+    "score": 0.483093,
+    "reasoning": "Operations Manager with 5.8 yrs exp at Hooli; 0 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0015581",
+    "rank": 274,
+    "score": 0.483084,
+    "reasoning": "Senior Software Engineer (ML) with 6.0 yrs exp at Niramai; 2 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0061402",
+    "rank": 275,
+    "score": 0.482947,
+    "reasoning": "Senior Software Engineer with 6.0 yrs exp at Zomato; 1 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0070348",
+    "rank": 276,
+    "score": 0.482919,
+    "reasoning": "Mechanical Engineer with 9.2 yrs exp at Hooli; 0 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0014909",
+    "rank": 277,
+    "score": 0.482538,
+    "reasoning": "Computer Vision Engineer with 4.8 yrs exp at Niramai; 1 required skills matched (scored 0.483)."
+  },
+  {
+    "candidate_id": "CAND_0071205",
+    "rank": 278,
+    "score": 0.482307,
+    "reasoning": "Senior Software Engineer (ML) with 4.6 yrs exp at PharmEasy; 3 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0066179",
+    "rank": 279,
+    "score": 0.481993,
+    "reasoning": "Senior Software Engineer with 4.2 yrs exp at Vedantu; 1 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0025640",
+    "rank": 280,
+    "score": 0.481956,
+    "reasoning": "AI Research Engineer with 5.6 yrs exp at HCL; 4 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0027260",
+    "rank": 281,
+    "score": 0.481692,
+    "reasoning": "Senior Software Engineer with 5.6 yrs exp at Vedantu; 0 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0067401",
+    "rank": 282,
+    "score": 0.4816,
+    "reasoning": "Senior Software Engineer with 7.3 yrs exp at InMobi; 0 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0058237",
+    "rank": 283,
+    "score": 0.481513,
+    "reasoning": "Sales Executive with 9.7 yrs exp at Hooli; 0 required skills matched (scored 0.482)."
+  },
+  {
+    "candidate_id": "CAND_0072547",
+    "rank": 284,
+    "score": 0.481421,
+    "reasoning": "Senior Software Engineer (ML) with 5.1 yrs exp at Vedantu; 3 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0046459",
+    "rank": 285,
+    "score": 0.481369,
+    "reasoning": "AI Research Engineer with 4.5 yrs exp at upGrad; 2 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0018387",
+    "rank": 286,
+    "score": 0.481111,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at Wayne Enterprises; 1 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0098624",
+    "rank": 287,
+    "score": 0.481034,
+    "reasoning": "Senior Software Engineer (ML) with 6.3 yrs exp at CRED; 2 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0014875",
+    "rank": 288,
+    "score": 0.480936,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at Infosys; 0 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0076453",
+    "rank": 289,
+    "score": 0.480842,
+    "reasoning": "Senior Software Engineer with 3.2 yrs exp at Paytm; 0 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0034298",
+    "rank": 290,
+    "score": 0.480802,
+    "reasoning": "Mechanical Engineer with 5.2 yrs exp at Hooli; 0 required skills matched (scored 0.481)."
+  },
+  {
+    "candidate_id": "CAND_0016229",
+    "rank": 291,
+    "score": 0.480366,
+    "reasoning": "Senior Software Engineer with 7.9 yrs exp at Initech; 0 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0067360",
+    "rank": 292,
+    "score": 0.48007,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at Acme Corp; 2 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0018613",
+    "rank": 293,
+    "score": 0.479848,
+    "reasoning": "Senior Software Engineer (ML) with 4.8 yrs exp at Haptik; 1 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0091254",
+    "rank": 294,
+    "score": 0.479825,
+    "reasoning": "AI Research Engineer with 5.2 yrs exp at Zoho; 4 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0096104",
+    "rank": 295,
+    "score": 0.479749,
+    "reasoning": "AI Specialist with 7.0 yrs exp at Yellow.ai; 2 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0051486",
+    "rank": 296,
+    "score": 0.47959,
+    "reasoning": "AI Specialist with 5.9 yrs exp at Aganitha; 2 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0040903",
+    "rank": 297,
+    "score": 0.479585,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Wipro; 1 required skills matched (scored 0.480)."
+  },
+  {
+    "candidate_id": "CAND_0011643",
+    "rank": 298,
+    "score": 0.479254,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at Swiggy; 2 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0014764",
+    "rank": 299,
+    "score": 0.478886,
+    "reasoning": "Business Analyst with 6.0 yrs exp at Hooli; 0 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0028527",
+    "rank": 300,
+    "score": 0.478772,
+    "reasoning": "AI Specialist with 5.4 yrs exp at Tech Mahindra; 3 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0088602",
+    "rank": 301,
+    "score": 0.478714,
+    "reasoning": "AI Specialist with 4.8 yrs exp at Niramai; 0 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0048166",
+    "rank": 302,
+    "score": 0.478681,
+    "reasoning": "ML Engineer with 5.2 yrs exp at Aganitha; 2 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0064282",
+    "rank": 303,
+    "score": 0.478549,
+    "reasoning": "Senior Software Engineer with 6.7 yrs exp at Initech; 1 required skills matched (scored 0.479)."
+  },
+  {
+    "candidate_id": "CAND_0092568",
+    "rank": 304,
+    "score": 0.478499,
+    "reasoning": "AI Specialist with 5.7 yrs exp at TCS; 3 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0074317",
+    "rank": 305,
+    "score": 0.478386,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at Razorpay; 1 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0052706",
+    "rank": 306,
+    "score": 0.478358,
+    "reasoning": "AI Research Engineer with 5.1 yrs exp at Swiggy; 3 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0043860",
+    "rank": 307,
+    "score": 0.478231,
+    "reasoning": "Junior ML Engineer with 6.1 yrs exp at Aganitha; 3 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0060871",
+    "rank": 308,
+    "score": 0.477982,
+    "reasoning": "HR Manager with 9.7 yrs exp at Hooli; 0 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0000705",
+    "rank": 309,
+    "score": 0.477957,
+    "reasoning": "AI Research Engineer with 3.6 yrs exp at Zomato; 2 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0095213",
+    "rank": 310,
+    "score": 0.477854,
+    "reasoning": "ML Engineer with 5.1 yrs exp at Genpact AI; 3 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0058458",
+    "rank": 311,
+    "score": 0.477634,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at Infosys; 1 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0091890",
+    "rank": 312,
+    "score": 0.477608,
+    "reasoning": "AI Research Engineer with 4.7 yrs exp at Verloop.io; 3 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0056754",
+    "rank": 313,
+    "score": 0.477589,
+    "reasoning": "Senior Software Engineer with 4.9 yrs exp at Infosys; 0 required skills matched (scored 0.478)."
+  },
+  {
+    "candidate_id": "CAND_0050089",
+    "rank": 314,
+    "score": 0.477319,
+    "reasoning": "Senior Software Engineer with 2.5 yrs exp at Mindtree; 0 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0073314",
+    "rank": 315,
+    "score": 0.477318,
+    "reasoning": "Senior Software Engineer (ML) with 5.2 yrs exp at Aganitha; 3 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0077498",
+    "rank": 316,
+    "score": 0.477283,
+    "reasoning": "Senior Software Engineer (ML) with 5.4 yrs exp at Niramai; 3 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0014683",
+    "rank": 317,
+    "score": 0.477282,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at Rephrase.ai; 1 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0067318",
+    "rank": 318,
+    "score": 0.477249,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Zomato; 1 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0091899",
+    "rank": 319,
+    "score": 0.477158,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at PhonePe; 5 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0097905",
+    "rank": 320,
+    "score": 0.476965,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at PolicyBazaar; 0 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0076956",
+    "rank": 321,
+    "score": 0.476739,
+    "reasoning": "Senior Software Engineer (ML) with 5.7 yrs exp at Paytm; 1 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0044389",
+    "rank": 322,
+    "score": 0.476633,
+    "reasoning": "Senior Data Engineer with 2.5 yrs exp at Dream11; 2 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0080822",
+    "rank": 323,
+    "score": 0.47663,
+    "reasoning": "Senior Software Engineer with 3.1 yrs exp at PolicyBazaar; 0 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0042700",
+    "rank": 324,
+    "score": 0.476505,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at upGrad; 1 required skills matched (scored 0.477)."
+  },
+  {
+    "candidate_id": "CAND_0063097",
+    "rank": 325,
+    "score": 0.476443,
+    "reasoning": "Senior Software Engineer (ML) with 6.5 yrs exp at Genpact AI; 1 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0071747",
+    "rank": 326,
+    "score": 0.476324,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at Rephrase.ai; 1 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0000310",
+    "rank": 327,
+    "score": 0.476179,
+    "reasoning": "Sales Executive with 5.6 yrs exp at Hooli; 0 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0008392",
+    "rank": 328,
+    "score": 0.476118,
+    "reasoning": "Senior Software Engineer with 4.2 yrs exp at PolicyBazaar; 3 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0011263",
+    "rank": 329,
+    "score": 0.476071,
+    "reasoning": "ML Engineer with 5.1 yrs exp at Ola; 3 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0004534",
+    "rank": 330,
+    "score": 0.47601,
+    "reasoning": "Senior Software Engineer (ML) with 4.2 yrs exp at Glance; 0 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0082913",
+    "rank": 331,
+    "score": 0.475966,
+    "reasoning": "Senior Software Engineer (ML) with 5.5 yrs exp at InMobi; 2 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0081086",
+    "rank": 332,
+    "score": 0.475595,
+    "reasoning": "AI Specialist with 5.2 yrs exp at Observe.AI; 3 required skills matched (scored 0.476)."
+  },
+  {
+    "candidate_id": "CAND_0043734",
+    "rank": 333,
+    "score": 0.475203,
+    "reasoning": "HR Manager with 8.3 yrs exp at Hooli; 0 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0046273",
+    "rank": 334,
+    "score": 0.475006,
+    "reasoning": "Graphic Designer with 9.7 yrs exp at Hooli; 0 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0006757",
+    "rank": 335,
+    "score": 0.47483,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Unacademy; 1 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0026677",
+    "rank": 336,
+    "score": 0.474756,
+    "reasoning": "Senior Software Engineer with 4.8 yrs exp at upGrad; 1 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0047542",
+    "rank": 337,
+    "score": 0.474753,
+    "reasoning": "Senior Software Engineer (ML) with 5.0 yrs exp at Meesho; 3 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0077552",
+    "rank": 338,
+    "score": 0.47475,
+    "reasoning": "Senior Software Engineer (ML) with 3.4 yrs exp at Tech Mahindra; 2 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0025738",
+    "rank": 339,
+    "score": 0.474616,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Razorpay; 0 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0026565",
+    "rank": 340,
+    "score": 0.474572,
+    "reasoning": "Senior Software Engineer with 3.1 yrs exp at Swiggy; 1 required skills matched (scored 0.475)."
+  },
+  {
+    "candidate_id": "CAND_0083975",
+    "rank": 341,
+    "score": 0.474213,
+    "reasoning": "Senior Software Engineer with 3.0 yrs exp at Initech; 3 required skills matched (scored 0.474)."
+  },
+  {
+    "candidate_id": "CAND_0048265",
+    "rank": 342,
+    "score": 0.474191,
+    "reasoning": "AI Research Engineer with 4.3 yrs exp at Niramai; 0 required skills matched (scored 0.474)."
+  },
+  {
+    "candidate_id": "CAND_0020617",
+    "rank": 343,
+    "score": 0.474001,
+    "reasoning": "Senior Software Engineer with 5.7 yrs exp at Pied Piper; 1 required skills matched (scored 0.474)."
+  },
+  {
+    "candidate_id": "CAND_0005191",
+    "rank": 344,
+    "score": 0.473315,
+    "reasoning": "AI Specialist with 6.2 yrs exp at Flipkart; 3 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0091348",
+    "rank": 345,
+    "score": 0.473276,
+    "reasoning": "Senior Software Engineer (ML) with 3.7 yrs exp at Rephrase.ai; 1 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0097644",
+    "rank": 346,
+    "score": 0.473224,
+    "reasoning": "Senior Software Engineer with 4.6 yrs exp at Mphasis; 2 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0033842",
+    "rank": 347,
+    "score": 0.47311,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at Rephrase.ai; 3 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0069643",
+    "rank": 348,
+    "score": 0.473045,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Vedantu; 0 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0087589",
+    "rank": 349,
+    "score": 0.472701,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at Wipro; 2 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0073669",
+    "rank": 350,
+    "score": 0.472551,
+    "reasoning": "Senior Software Engineer with 4.3 yrs exp at Ola; 1 required skills matched (scored 0.473)."
+  },
+  {
+    "candidate_id": "CAND_0042441",
+    "rank": 351,
+    "score": 0.472308,
+    "reasoning": "AI Research Engineer with 4.1 yrs exp at Nykaa; 3 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0060315",
+    "rank": 352,
+    "score": 0.472027,
+    "reasoning": "Senior Software Engineer (ML) with 5.4 yrs exp at Glance; 1 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0019200",
+    "rank": 353,
+    "score": 0.471982,
+    "reasoning": "AI Research Engineer with 7.0 yrs exp at Wipro; 2 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0072332",
+    "rank": 354,
+    "score": 0.471907,
+    "reasoning": "Senior Data Engineer with 5.2 yrs exp at Vedantu; 1 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0078785",
+    "rank": 355,
+    "score": 0.471804,
+    "reasoning": "AI Research Engineer with 6.3 yrs exp at CRED; 1 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0074274",
+    "rank": 356,
+    "score": 0.471743,
+    "reasoning": "Sales Executive with 5.7 yrs exp at Hooli; 0 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0093946",
+    "rank": 357,
+    "score": 0.47173,
+    "reasoning": "HR Manager with 6.5 yrs exp at Dunder Mifflin; 0 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0010519",
+    "rank": 358,
+    "score": 0.471515,
+    "reasoning": "Sales Executive with 7.9 yrs exp at Wipro; 0 required skills matched (scored 0.472)."
+  },
+  {
+    "candidate_id": "CAND_0013665",
+    "rank": 359,
+    "score": 0.471396,
+    "reasoning": "Senior Software Engineer (ML) with 5.2 yrs exp at InMobi; 2 required skills matched (scored 0.471)."
+  },
+  {
+    "candidate_id": "CAND_0043676",
+    "rank": 360,
+    "score": 0.471228,
+    "reasoning": "Senior Software Engineer (ML) with 6.1 yrs exp at Observe.AI; 0 required skills matched (scored 0.471)."
+  },
+  {
+    "candidate_id": "CAND_0049687",
+    "rank": 361,
+    "score": 0.471218,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at Capgemini; 1 required skills matched (scored 0.471)."
+  },
+  {
+    "candidate_id": "CAND_0064130",
+    "rank": 362,
+    "score": 0.471046,
+    "reasoning": "AI Research Engineer with 6.7 yrs exp at Unacademy; 2 required skills matched (scored 0.471)."
+  },
+  {
+    "candidate_id": "CAND_0051841",
+    "rank": 363,
+    "score": 0.470345,
+    "reasoning": "Senior Software Engineer with 5.7 yrs exp at BYJU'S; 0 required skills matched (scored 0.470)."
+  },
+  {
+    "candidate_id": "CAND_0059440",
+    "rank": 364,
+    "score": 0.470231,
+    "reasoning": "AI Research Engineer with 3.6 yrs exp at CRED; 1 required skills matched (scored 0.470)."
+  },
+  {
+    "candidate_id": "CAND_0057871",
+    "rank": 365,
+    "score": 0.469989,
+    "reasoning": "Senior Software Engineer with 7.7 yrs exp at Acme Corp; 1 required skills matched (scored 0.470)."
+  },
+  {
+    "candidate_id": "CAND_0073961",
+    "rank": 366,
+    "score": 0.469989,
+    "reasoning": "Senior Data Engineer with 3.5 yrs exp at Vedantu; 2 required skills matched (scored 0.470)."
+  },
+  {
+    "candidate_id": "CAND_0066194",
+    "rank": 367,
+    "score": 0.469962,
+    "reasoning": "Senior Software Engineer with 2.9 yrs exp at Dream11; 0 required skills matched (scored 0.470)."
+  },
+  {
+    "candidate_id": "CAND_0047907",
+    "rank": 368,
+    "score": 0.469455,
+    "reasoning": "AI Research Engineer with 6.6 yrs exp at Vedantu; 2 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0022589",
+    "rank": 369,
+    "score": 0.469219,
+    "reasoning": "Senior Software Engineer with 6.4 yrs exp at Tech Mahindra; 0 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0023458",
+    "rank": 370,
+    "score": 0.469077,
+    "reasoning": "AI Research Engineer with 5.0 yrs exp at BYJU'S; 3 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0005087",
+    "rank": 371,
+    "score": 0.468825,
+    "reasoning": "Business Analyst with 10.6 yrs exp at Globex Inc; 0 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0077837",
+    "rank": 372,
+    "score": 0.468796,
+    "reasoning": "Senior Data Engineer with 4.8 yrs exp at Acme Corp; 1 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0008624",
+    "rank": 373,
+    "score": 0.468759,
+    "reasoning": "Senior Software Engineer with 3.7 yrs exp at Mindtree; 1 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0046278",
+    "rank": 374,
+    "score": 0.468622,
+    "reasoning": "Senior Software Engineer (ML) with 4.6 yrs exp at Dream11; 3 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0073204",
+    "rank": 375,
+    "score": 0.468559,
+    "reasoning": "Senior Software Engineer (ML) with 3.4 yrs exp at Swiggy; 3 required skills matched (scored 0.469)."
+  },
+  {
+    "candidate_id": "CAND_0081321",
+    "rank": 376,
+    "score": 0.468457,
+    "reasoning": "Senior Software Engineer (ML) with 5.3 yrs exp at Freshworks; 3 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0043958",
+    "rank": 377,
+    "score": 0.46838,
+    "reasoning": "AI Research Engineer with 6.7 yrs exp at Dream11; 3 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0052744",
+    "rank": 378,
+    "score": 0.468339,
+    "reasoning": "Senior Software Engineer (ML) with 4.9 yrs exp at Niramai; 3 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0005847",
+    "rank": 379,
+    "score": 0.468187,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at TCS; 1 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0034177",
+    "rank": 380,
+    "score": 0.468045,
+    "reasoning": "Senior Software Engineer (ML) with 3.6 yrs exp at Mad Street Den; 1 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0047161",
+    "rank": 381,
+    "score": 0.467968,
+    "reasoning": "Mechanical Engineer with 7.0 yrs exp at Wayne Enterprises; 0 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0097256",
+    "rank": 382,
+    "score": 0.467907,
+    "reasoning": "Senior Software Engineer (ML) with 4.0 yrs exp at Razorpay; 0 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0044046",
+    "rank": 383,
+    "score": 0.467823,
+    "reasoning": "Senior Software Engineer with 5.9 yrs exp at upGrad; 1 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0058817",
+    "rank": 384,
+    "score": 0.467598,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at Dunder Mifflin; 1 required skills matched (scored 0.468)."
+  },
+  {
+    "candidate_id": "CAND_0094445",
+    "rank": 385,
+    "score": 0.46738,
+    "reasoning": "AI Specialist with 4.7 yrs exp at Saarthi.ai; 0 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0040102",
+    "rank": 386,
+    "score": 0.467153,
+    "reasoning": "Senior Software Engineer (ML) with 3.4 yrs exp at PolicyBazaar; 2 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0030550",
+    "rank": 387,
+    "score": 0.467047,
+    "reasoning": "AI Research Engineer with 5.2 yrs exp at Rephrase.ai; 1 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0075502",
+    "rank": 388,
+    "score": 0.466911,
+    "reasoning": "Senior Software Engineer (ML) with 3.3 yrs exp at PharmEasy; 4 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0008583",
+    "rank": 389,
+    "score": 0.466886,
+    "reasoning": "Senior Software Engineer with 4.4 yrs exp at Hooli; 0 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0023671",
+    "rank": 390,
+    "score": 0.466877,
+    "reasoning": "Senior Software Engineer with 3.8 yrs exp at InMobi; 1 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0072937",
+    "rank": 391,
+    "score": 0.46686,
+    "reasoning": "Senior Software Engineer with 7.6 yrs exp at Initech; 0 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0060673",
+    "rank": 392,
+    "score": 0.46684,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at Freshworks; 0 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0093446",
+    "rank": 393,
+    "score": 0.466822,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Zomato; 0 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0084460",
+    "rank": 394,
+    "score": 0.466783,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at upGrad; 1 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0018553",
+    "rank": 395,
+    "score": 0.466662,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at Vedantu; 1 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0001708",
+    "rank": 396,
+    "score": 0.466527,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Pied Piper; 2 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0004112",
+    "rank": 397,
+    "score": 0.466523,
+    "reasoning": "Senior Software Engineer (ML) with 6.5 yrs exp at Zoho; 1 required skills matched (scored 0.467)."
+  },
+  {
+    "candidate_id": "CAND_0029279",
+    "rank": 398,
+    "score": 0.466418,
+    "reasoning": "Operations Manager with 6.2 yrs exp at Wipro; 0 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0042761",
+    "rank": 399,
+    "score": 0.466247,
+    "reasoning": "Senior Software Engineer with 5.2 yrs exp at Mphasis; 1 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0013755",
+    "rank": 400,
+    "score": 0.466209,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at CRED; 1 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0086672",
+    "rank": 401,
+    "score": 0.466171,
+    "reasoning": "Customer Support with 5.1 yrs exp at Pied Piper; 0 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0091847",
+    "rank": 402,
+    "score": 0.465918,
+    "reasoning": "Senior Software Engineer with 4.0 yrs exp at Ola; 0 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0031829",
+    "rank": 403,
+    "score": 0.465718,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at InMobi; 1 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0084289",
+    "rank": 404,
+    "score": 0.465642,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Capgemini; 2 required skills matched (scored 0.466)."
+  },
+  {
+    "candidate_id": "CAND_0041696",
+    "rank": 405,
+    "score": 0.465413,
+    "reasoning": "Senior Software Engineer (ML) with 6.2 yrs exp at Saarthi.ai; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0064116",
+    "rank": 406,
+    "score": 0.465347,
+    "reasoning": "Senior Software Engineer with 6.1 yrs exp at Flipkart; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0062707",
+    "rank": 407,
+    "score": 0.465344,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at Locobuzz; 3 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0058412",
+    "rank": 408,
+    "score": 0.465322,
+    "reasoning": "Senior Software Engineer (ML) with 6.6 yrs exp at InMobi; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0068985",
+    "rank": 409,
+    "score": 0.465205,
+    "reasoning": "Senior Software Engineer (ML) with 5.2 yrs exp at Locobuzz; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0013392",
+    "rank": 410,
+    "score": 0.465197,
+    "reasoning": "Senior Software Engineer with 4.6 yrs exp at Paytm; 3 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0003100",
+    "rank": 411,
+    "score": 0.465173,
+    "reasoning": "AI Specialist with 5.5 yrs exp at Verloop.io; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0089249",
+    "rank": 412,
+    "score": 0.465098,
+    "reasoning": "Senior Software Engineer (ML) with 3.1 yrs exp at Meesho; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0041614",
+    "rank": 413,
+    "score": 0.465087,
+    "reasoning": "AI Specialist with 3.2 yrs exp at Glance; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0080383",
+    "rank": 414,
+    "score": 0.464773,
+    "reasoning": "Senior Data Engineer with 4.5 yrs exp at Tech Mahindra; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0036008",
+    "rank": 415,
+    "score": 0.464732,
+    "reasoning": "Senior Data Engineer with 4.8 yrs exp at Flipkart; 3 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0031842",
+    "rank": 416,
+    "score": 0.464708,
+    "reasoning": "AI Specialist with 3.5 yrs exp at Ola; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0046650",
+    "rank": 417,
+    "score": 0.464639,
+    "reasoning": "Senior Software Engineer with 4.2 yrs exp at Capgemini; 0 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0036603",
+    "rank": 418,
+    "score": 0.464631,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at Cognizant; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0040200",
+    "rank": 419,
+    "score": 0.46462,
+    "reasoning": "AI Research Engineer with 5.5 yrs exp at PharmEasy; 4 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0027993",
+    "rank": 420,
+    "score": 0.464585,
+    "reasoning": "Senior Software Engineer with 3.5 yrs exp at Infosys; 2 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0048029",
+    "rank": 421,
+    "score": 0.464537,
+    "reasoning": "Senior Software Engineer with 6.9 yrs exp at Wipro; 1 required skills matched (scored 0.465)."
+  },
+  {
+    "candidate_id": "CAND_0008517",
+    "rank": 422,
+    "score": 0.464481,
+    "reasoning": "AI Research Engineer with 5.6 yrs exp at Locobuzz; 2 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0038552",
+    "rank": 423,
+    "score": 0.464189,
+    "reasoning": "Senior Software Engineer with 6.1 yrs exp at Mphasis; 2 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0067144",
+    "rank": 424,
+    "score": 0.464074,
+    "reasoning": "Senior Software Engineer with 3.1 yrs exp at upGrad; 0 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0058300",
+    "rank": 425,
+    "score": 0.464047,
+    "reasoning": "AI Research Engineer with 4.5 yrs exp at Wipro; 1 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0089829",
+    "rank": 426,
+    "score": 0.464005,
+    "reasoning": "Senior Software Engineer (ML) with 4.2 yrs exp at Swiggy; 1 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0065726",
+    "rank": 427,
+    "score": 0.463871,
+    "reasoning": "Senior Software Engineer with 5.2 yrs exp at Tech Mahindra; 1 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0080971",
+    "rank": 428,
+    "score": 0.463778,
+    "reasoning": "Senior Data Engineer with 5.3 yrs exp at Swiggy; 0 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0067643",
+    "rank": 429,
+    "score": 0.463553,
+    "reasoning": "AI Research Engineer with 6.0 yrs exp at PhonePe; 3 required skills matched (scored 0.464)."
+  },
+  {
+    "candidate_id": "CAND_0002604",
+    "rank": 430,
+    "score": 0.46336,
+    "reasoning": "Senior Software Engineer with 6.8 yrs exp at Hooli; 1 required skills matched (scored 0.463)."
+  },
+  {
+    "candidate_id": "CAND_0074040",
+    "rank": 431,
+    "score": 0.463358,
+    "reasoning": "Senior Software Engineer with 3.0 yrs exp at Capgemini; 0 required skills matched (scored 0.463)."
+  },
+  {
+    "candidate_id": "CAND_0021827",
+    "rank": 432,
+    "score": 0.463233,
+    "reasoning": "AI Research Engineer with 4.4 yrs exp at Unacademy; 3 required skills matched (scored 0.463)."
+  },
+  {
+    "candidate_id": "CAND_0025923",
+    "rank": 433,
+    "score": 0.462803,
+    "reasoning": "Senior Software Engineer (ML) with 5.0 yrs exp at HCL; 2 required skills matched (scored 0.463)."
+  },
+  {
+    "candidate_id": "CAND_0060886",
+    "rank": 434,
+    "score": 0.462417,
+    "reasoning": "Senior Software Engineer (ML) with 4.6 yrs exp at Genpact AI; 3 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0048930",
+    "rank": 435,
+    "score": 0.462286,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at Globex Inc; 2 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0051003",
+    "rank": 436,
+    "score": 0.461983,
+    "reasoning": "Senior Software Engineer (ML) with 4.0 yrs exp at Genpact AI; 2 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0033455",
+    "rank": 437,
+    "score": 0.461951,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at Capgemini; 3 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0027357",
+    "rank": 438,
+    "score": 0.461836,
+    "reasoning": "Customer Support with 10.9 yrs exp at Hooli; 0 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0021442",
+    "rank": 439,
+    "score": 0.461816,
+    "reasoning": "AI Specialist with 3.9 yrs exp at InMobi; 2 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0046526",
+    "rank": 440,
+    "score": 0.461739,
+    "reasoning": "ML Engineer with 5.5 yrs exp at Ola; 2 required skills matched (scored 0.462)."
+  },
+  {
+    "candidate_id": "CAND_0086650",
+    "rank": 441,
+    "score": 0.461431,
+    "reasoning": "Senior Data Engineer with 7.6 yrs exp at Cognizant; 1 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0071880",
+    "rank": 442,
+    "score": 0.460934,
+    "reasoning": "Senior Software Engineer (ML) with 5.8 yrs exp at Locobuzz; 2 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0024878",
+    "rank": 443,
+    "score": 0.460933,
+    "reasoning": "AI Specialist with 5.7 yrs exp at HCL; 3 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0046132",
+    "rank": 444,
+    "score": 0.460676,
+    "reasoning": "AI Research Engineer with 4.3 yrs exp at Verloop.io; 2 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0029117",
+    "rank": 445,
+    "score": 0.460598,
+    "reasoning": "Senior Software Engineer (ML) with 5.6 yrs exp at Freshworks; 2 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0028263",
+    "rank": 446,
+    "score": 0.460592,
+    "reasoning": "Senior Data Engineer with 2.7 yrs exp at Nykaa; 0 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0087889",
+    "rank": 447,
+    "score": 0.460514,
+    "reasoning": "Customer Support with 7.7 yrs exp at Dunder Mifflin; 0 required skills matched (scored 0.461)."
+  },
+  {
+    "candidate_id": "CAND_0036570",
+    "rank": 448,
+    "score": 0.460393,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at BYJU'S; 1 required skills matched (scored 0.460)."
+  },
+  {
+    "candidate_id": "CAND_0010593",
+    "rank": 449,
+    "score": 0.459969,
+    "reasoning": "Senior Software Engineer with 6.6 yrs exp at Tech Mahindra; 3 required skills matched (scored 0.460)."
+  },
+  {
+    "candidate_id": "CAND_0081709",
+    "rank": 450,
+    "score": 0.459967,
+    "reasoning": "AI Research Engineer with 5.5 yrs exp at PolicyBazaar; 1 required skills matched (scored 0.460)."
+  },
+  {
+    "candidate_id": "CAND_0093474",
+    "rank": 451,
+    "score": 0.459925,
+    "reasoning": "Senior Software Engineer (ML) with 5.3 yrs exp at Wipro; 2 required skills matched (scored 0.460)."
+  },
+  {
+    "candidate_id": "CAND_0022274",
+    "rank": 452,
+    "score": 0.459836,
+    "reasoning": "AI Research Engineer with 4.5 yrs exp at Yellow.ai; 1 required skills matched (scored 0.460)."
+  },
+  {
+    "candidate_id": "CAND_0056435",
+    "rank": 453,
+    "score": 0.459347,
+    "reasoning": "Senior Data Engineer with 4.2 yrs exp at Tech Mahindra; 0 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0091832",
+    "rank": 454,
+    "score": 0.459197,
+    "reasoning": "Senior Data Engineer with 3.4 yrs exp at Unacademy; 1 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0028040",
+    "rank": 455,
+    "score": 0.459123,
+    "reasoning": "Senior Software Engineer with 3.9 yrs exp at Flipkart; 1 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0093883",
+    "rank": 456,
+    "score": 0.459004,
+    "reasoning": "AI Research Engineer with 5.0 yrs exp at Wysa; 2 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0079688",
+    "rank": 457,
+    "score": 0.458882,
+    "reasoning": "Senior Software Engineer (ML) with 3.3 yrs exp at Aganitha; 3 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0024950",
+    "rank": 458,
+    "score": 0.458873,
+    "reasoning": "Senior Data Engineer with 3.6 yrs exp at Razorpay; 0 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0080794",
+    "rank": 459,
+    "score": 0.458825,
+    "reasoning": "AI Research Engineer with 6.2 yrs exp at Wipro; 1 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0071087",
+    "rank": 460,
+    "score": 0.45882,
+    "reasoning": "Senior Software Engineer (ML) with 5.3 yrs exp at Genpact AI; 4 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0089470",
+    "rank": 461,
+    "score": 0.458592,
+    "reasoning": "AI Research Engineer with 6.5 yrs exp at Zomato; 3 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0008202",
+    "rank": 462,
+    "score": 0.45854,
+    "reasoning": "Senior Software Engineer (ML) with 5.7 yrs exp at Yellow.ai; 4 required skills matched (scored 0.459)."
+  },
+  {
+    "candidate_id": "CAND_0068012",
+    "rank": 463,
+    "score": 0.458499,
+    "reasoning": "Junior ML Engineer with 5.7 yrs exp at Vedantu; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0073556",
+    "rank": 464,
+    "score": 0.458451,
+    "reasoning": "AI Research Engineer with 4.4 yrs exp at Nykaa; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0059776",
+    "rank": 465,
+    "score": 0.458443,
+    "reasoning": "HR Manager with 8.5 yrs exp at Hooli; 0 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0011925",
+    "rank": 466,
+    "score": 0.458419,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at upGrad; 0 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0022426",
+    "rank": 467,
+    "score": 0.458412,
+    "reasoning": "Senior Software Engineer with 6.2 yrs exp at Mindtree; 0 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0081817",
+    "rank": 468,
+    "score": 0.458387,
+    "reasoning": "Senior Software Engineer with 4.4 yrs exp at Vedantu; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0078810",
+    "rank": 469,
+    "score": 0.458078,
+    "reasoning": "Senior Software Engineer (ML) with 6.9 yrs exp at Dream11; 3 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0070547",
+    "rank": 470,
+    "score": 0.457941,
+    "reasoning": "Senior Software Engineer with 3.5 yrs exp at Mindtree; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0085706",
+    "rank": 471,
+    "score": 0.457902,
+    "reasoning": "Senior Software Engineer with 7.7 yrs exp at Flipkart; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0062363",
+    "rank": 472,
+    "score": 0.457838,
+    "reasoning": "Senior Software Engineer with 5.7 yrs exp at Capgemini; 2 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0058407",
+    "rank": 473,
+    "score": 0.457783,
+    "reasoning": "Senior Software Engineer with 6.7 yrs exp at Ola; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0003233",
+    "rank": 474,
+    "score": 0.457736,
+    "reasoning": "Senior Data Engineer with 2.8 yrs exp at Cognizant; 1 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0013111",
+    "rank": 475,
+    "score": 0.457618,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at Saarthi.ai; 3 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0065139",
+    "rank": 476,
+    "score": 0.457581,
+    "reasoning": "AI Research Engineer with 5.2 yrs exp at Niramai; 2 required skills matched (scored 0.458)."
+  },
+  {
+    "candidate_id": "CAND_0023076",
+    "rank": 477,
+    "score": 0.456879,
+    "reasoning": "AI Research Engineer with 3.7 yrs exp at Razorpay; 1 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0051145",
+    "rank": 478,
+    "score": 0.456857,
+    "reasoning": "Senior Software Engineer with 2.9 yrs exp at Mindtree; 0 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0045027",
+    "rank": 479,
+    "score": 0.456851,
+    "reasoning": "Senior Software Engineer (ML) with 3.0 yrs exp at Paytm; 1 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0028413",
+    "rank": 480,
+    "score": 0.456786,
+    "reasoning": "Senior Data Engineer with 6.3 yrs exp at Nykaa; 2 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0054377",
+    "rank": 481,
+    "score": 0.456708,
+    "reasoning": "AI Research Engineer with 4.6 yrs exp at Saarthi.ai; 1 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0049220",
+    "rank": 482,
+    "score": 0.456573,
+    "reasoning": "Senior Software Engineer with 5.6 yrs exp at Pied Piper; 2 required skills matched (scored 0.457)."
+  },
+  {
+    "candidate_id": "CAND_0065193",
+    "rank": 483,
+    "score": 0.456361,
+    "reasoning": "Mechanical Engineer with 14.2 yrs exp at Wipro; 0 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0025265",
+    "rank": 484,
+    "score": 0.456246,
+    "reasoning": "Senior Software Engineer with 3.7 yrs exp at Paytm; 1 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0040092",
+    "rank": 485,
+    "score": 0.456214,
+    "reasoning": "Senior Software Engineer (ML) with 4.4 yrs exp at Haptik; 1 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0020494",
+    "rank": 486,
+    "score": 0.456146,
+    "reasoning": "AI Research Engineer with 5.9 yrs exp at Vedantu; 3 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0096469",
+    "rank": 487,
+    "score": 0.456123,
+    "reasoning": "Senior Software Engineer with 2.7 yrs exp at Acme Corp; 1 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0093530",
+    "rank": 488,
+    "score": 0.455926,
+    "reasoning": "Senior Software Engineer (ML) with 3.2 yrs exp at Vedantu; 4 required skills matched (scored 0.456)."
+  },
+  {
+    "candidate_id": "CAND_0059190",
+    "rank": 489,
+    "score": 0.455358,
+    "reasoning": "Senior Software Engineer with 5.5 yrs exp at Cognizant; 1 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0058152",
+    "rank": 490,
+    "score": 0.455272,
+    "reasoning": "Data Scientist with 3.6 yrs exp at Flipkart; 1 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0048509",
+    "rank": 491,
+    "score": 0.455185,
+    "reasoning": "AI Research Engineer with 4.2 yrs exp at Niramai; 5 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0069259",
+    "rank": 492,
+    "score": 0.455108,
+    "reasoning": "Senior Software Engineer with 3.6 yrs exp at PolicyBazaar; 0 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0059224",
+    "rank": 493,
+    "score": 0.454718,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at CRED; 1 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0020845",
+    "rank": 494,
+    "score": 0.454532,
+    "reasoning": "AI Research Engineer with 7.0 yrs exp at Swiggy; 2 required skills matched (scored 0.455)."
+  },
+  {
+    "candidate_id": "CAND_0061703",
+    "rank": 495,
+    "score": 0.454418,
+    "reasoning": "Senior Software Engineer with 2.2 yrs exp at Hooli; 2 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0093192",
+    "rank": 496,
+    "score": 0.454354,
+    "reasoning": "Senior Data Engineer with 5.3 yrs exp at Pied Piper; 1 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0064521",
+    "rank": 497,
+    "score": 0.454189,
+    "reasoning": "Senior Software Engineer with 5.3 yrs exp at BYJU'S; 0 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0076995",
+    "rank": 498,
+    "score": 0.454116,
+    "reasoning": "AI Research Engineer with 4.4 yrs exp at Haptik; 1 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0072803",
+    "rank": 499,
+    "score": 0.454096,
+    "reasoning": "AI Research Engineer with 3.3 yrs exp at Wipro; 0 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0034169",
+    "rank": 500,
+    "score": 0.454007,
+    "reasoning": "AI Research Engineer with 3.4 yrs exp at Krutrim; 3 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0032271",
+    "rank": 501,
+    "score": 0.453965,
+    "reasoning": "AI Research Engineer with 6.6 yrs exp at Mad Street Den; 1 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0075255",
+    "rank": 502,
+    "score": 0.45394,
+    "reasoning": "Senior Software Engineer with 2.5 yrs exp at Initech; 1 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0041348",
+    "rank": 503,
+    "score": 0.45389,
+    "reasoning": "AI Research Engineer with 3.0 yrs exp at Zoho; 2 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0078256",
+    "rank": 504,
+    "score": 0.453776,
+    "reasoning": "Senior Software Engineer with 4.0 yrs exp at Wipro; 0 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0032300",
+    "rank": 505,
+    "score": 0.453634,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at Dunder Mifflin; 0 required skills matched (scored 0.454)."
+  },
+  {
+    "candidate_id": "CAND_0084161",
+    "rank": 506,
+    "score": 0.453373,
+    "reasoning": "Senior Software Engineer (ML) with 3.9 yrs exp at Aganitha; 2 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0006821",
+    "rank": 507,
+    "score": 0.453342,
+    "reasoning": "Senior Software Engineer (ML) with 5.0 yrs exp at Unacademy; 3 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0025565",
+    "rank": 508,
+    "score": 0.453112,
+    "reasoning": "Senior Software Engineer with 2.5 yrs exp at Nykaa; 1 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0021163",
+    "rank": 509,
+    "score": 0.453021,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Razorpay; 0 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0002026",
+    "rank": 510,
+    "score": 0.452961,
+    "reasoning": "Senior Software Engineer with 3.7 yrs exp at HCL; 1 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0044712",
+    "rank": 511,
+    "score": 0.45294,
+    "reasoning": "Content Writer with 6.0 yrs exp at Wipro; 0 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0082973",
+    "rank": 512,
+    "score": 0.452772,
+    "reasoning": "AI Specialist with 6.4 yrs exp at Genpact AI; 4 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0075491",
+    "rank": 513,
+    "score": 0.452764,
+    "reasoning": "AI Research Engineer with 6.0 yrs exp at InMobi; 1 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0041026",
+    "rank": 514,
+    "score": 0.452537,
+    "reasoning": "Senior Software Engineer with 4.2 yrs exp at Cognizant; 1 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0074779",
+    "rank": 515,
+    "score": 0.452515,
+    "reasoning": "Senior Software Engineer with 5.4 yrs exp at TCS; 2 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0022853",
+    "rank": 516,
+    "score": 0.452512,
+    "reasoning": "Senior Data Engineer with 6.5 yrs exp at Zoho; 2 required skills matched (scored 0.453)."
+  },
+  {
+    "candidate_id": "CAND_0039131",
+    "rank": 517,
+    "score": 0.452338,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at HCL; 0 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0068910",
+    "rank": 518,
+    "score": 0.452323,
+    "reasoning": "Senior Software Engineer with 5.7 yrs exp at Ola; 0 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0056096",
+    "rank": 519,
+    "score": 0.452312,
+    "reasoning": "Senior Software Engineer with 7.4 yrs exp at Capgemini; 3 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0084681",
+    "rank": 520,
+    "score": 0.452285,
+    "reasoning": "AI Specialist with 3.5 yrs exp at Zomato; 3 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0002222",
+    "rank": 521,
+    "score": 0.452221,
+    "reasoning": "Senior Software Engineer with 5.0 yrs exp at InMobi; 1 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0005516",
+    "rank": 522,
+    "score": 0.452073,
+    "reasoning": "Senior Software Engineer with 2.4 yrs exp at Ola; 2 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0026840",
+    "rank": 523,
+    "score": 0.452012,
+    "reasoning": "Senior Software Engineer with 2.8 yrs exp at Vedantu; 0 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0003314",
+    "rank": 524,
+    "score": 0.45196,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at InMobi; 0 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0035598",
+    "rank": 525,
+    "score": 0.4519,
+    "reasoning": "Senior Software Engineer with 4.0 yrs exp at Mphasis; 1 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0085265",
+    "rank": 526,
+    "score": 0.451823,
+    "reasoning": "Senior Software Engineer with 3.4 yrs exp at InMobi; 2 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0070206",
+    "rank": 527,
+    "score": 0.451569,
+    "reasoning": "Senior Software Engineer (ML) with 4.9 yrs exp at Zomato; 1 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0035764",
+    "rank": 528,
+    "score": 0.451545,
+    "reasoning": "Senior Software Engineer (ML) with 6.8 yrs exp at Zomato; 4 required skills matched (scored 0.452)."
+  },
+  {
+    "candidate_id": "CAND_0029528",
+    "rank": 529,
+    "score": 0.451473,
+    "reasoning": "Senior Software Engineer with 6.0 yrs exp at Ola; 2 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0074921",
+    "rank": 530,
+    "score": 0.451428,
+    "reasoning": "Senior Data Engineer with 5.3 yrs exp at Stark Industries; 1 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0024947",
+    "rank": 531,
+    "score": 0.451419,
+    "reasoning": "AI Research Engineer with 6.1 yrs exp at HCL; 3 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0051507",
+    "rank": 532,
+    "score": 0.451352,
+    "reasoning": "Senior Software Engineer with 4.6 yrs exp at BYJU'S; 1 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0067091",
+    "rank": 533,
+    "score": 0.451349,
+    "reasoning": "Senior Software Engineer (ML) with 4.8 yrs exp at Saarthi.ai; 4 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0030583",
+    "rank": 534,
+    "score": 0.451273,
+    "reasoning": "Mechanical Engineer with 5.6 yrs exp at Globex Inc; 0 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0053472",
+    "rank": 535,
+    "score": 0.450777,
+    "reasoning": "Senior Software Engineer (ML) with 6.5 yrs exp at HCL; 2 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0077063",
+    "rank": 536,
+    "score": 0.450748,
+    "reasoning": "Senior Software Engineer with 2.8 yrs exp at Tech Mahindra; 1 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0036917",
+    "rank": 537,
+    "score": 0.450629,
+    "reasoning": "Mechanical Engineer with 5.9 yrs exp at Hooli; 0 required skills matched (scored 0.451)."
+  },
+  {
+    "candidate_id": "CAND_0015643",
+    "rank": 538,
+    "score": 0.450472,
+    "reasoning": "AI Research Engineer with 5.8 yrs exp at Rephrase.ai; 0 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0041932",
+    "rank": 539,
+    "score": 0.450432,
+    "reasoning": "Senior Software Engineer with 3.2 yrs exp at Wipro; 1 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0020770",
+    "rank": 540,
+    "score": 0.450369,
+    "reasoning": "Senior Data Engineer with 3.6 yrs exp at Hooli; 1 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0091674",
+    "rank": 541,
+    "score": 0.450332,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Mindtree; 0 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0081875",
+    "rank": 542,
+    "score": 0.450206,
+    "reasoning": "Senior Software Engineer with 2.9 yrs exp at Pied Piper; 3 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0072834",
+    "rank": 543,
+    "score": 0.450084,
+    "reasoning": "Senior Software Engineer (ML) with 6.2 yrs exp at Mad Street Den; 1 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0009516",
+    "rank": 544,
+    "score": 0.450064,
+    "reasoning": "AI Specialist with 6.9 yrs exp at Verloop.io; 2 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0005267",
+    "rank": 545,
+    "score": 0.450054,
+    "reasoning": "Software Engineer with 4.0 yrs exp at CRED; 0 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0087184",
+    "rank": 546,
+    "score": 0.450047,
+    "reasoning": "Mechanical Engineer with 5.9 yrs exp at Hooli; 0 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0089759",
+    "rank": 547,
+    "score": 0.449697,
+    "reasoning": "Senior Software Engineer with 4.5 yrs exp at PharmEasy; 0 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0015132",
+    "rank": 548,
+    "score": 0.449663,
+    "reasoning": "AI Specialist with 5.1 yrs exp at PhonePe; 1 required skills matched (scored 0.450)."
+  },
+  {
+    "candidate_id": "CAND_0012798",
+    "rank": 549,
+    "score": 0.449488,
+    "reasoning": "AI Research Engineer with 5.1 yrs exp at Vedantu; 0 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0007861",
+    "rank": 550,
+    "score": 0.449417,
+    "reasoning": "Senior Software Engineer (ML) with 5.3 yrs exp at Observe.AI; 1 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0082765",
+    "rank": 551,
+    "score": 0.449397,
+    "reasoning": "Senior Data Engineer with 5.9 yrs exp at Meesho; 1 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0036973",
+    "rank": 552,
+    "score": 0.449327,
+    "reasoning": "AI Research Engineer with 6.2 yrs exp at Rephrase.ai; 2 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0014133",
+    "rank": 553,
+    "score": 0.449293,
+    "reasoning": "Senior Data Engineer with 3.5 yrs exp at Razorpay; 2 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0081049",
+    "rank": 554,
+    "score": 0.449239,
+    "reasoning": "Content Writer with 10.3 yrs exp at Hooli; 0 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0088665",
+    "rank": 555,
+    "score": 0.449194,
+    "reasoning": "Senior Software Engineer with 5.6 yrs exp at Hooli; 1 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0016657",
+    "rank": 556,
+    "score": 0.448889,
+    "reasoning": "AI Research Engineer with 5.3 yrs exp at PhonePe; 2 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0062926",
+    "rank": 557,
+    "score": 0.448796,
+    "reasoning": "Senior Software Engineer with 6.5 yrs exp at Flipkart; 1 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0079199",
+    "rank": 558,
+    "score": 0.448703,
+    "reasoning": "Senior Data Engineer with 5.1 yrs exp at PolicyBazaar; 0 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0064969",
+    "rank": 559,
+    "score": 0.448618,
+    "reasoning": "Senior Software Engineer with 6.1 yrs exp at Stark Industries; 1 required skills matched (scored 0.449)."
+  },
+  {
+    "candidate_id": "CAND_0087529",
+    "rank": 560,
+    "score": 0.448392,
+    "reasoning": "AI Specialist with 4.0 yrs exp at InMobi; 2 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0066713",
+    "rank": 561,
+    "score": 0.448371,
+    "reasoning": "Senior Software Engineer (ML) with 5.7 yrs exp at Flipkart; 2 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0030967",
+    "rank": 562,
+    "score": 0.448318,
+    "reasoning": "Senior Software Engineer (ML) with 3.6 yrs exp at Wipro; 4 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0039029",
+    "rank": 563,
+    "score": 0.448085,
+    "reasoning": "Senior Data Engineer with 5.3 yrs exp at Acme Corp; 0 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0016863",
+    "rank": 564,
+    "score": 0.448009,
+    "reasoning": "Senior Software Engineer with 6.1 yrs exp at Cognizant; 0 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0075695",
+    "rank": 565,
+    "score": 0.447838,
+    "reasoning": "Senior Software Engineer with 5.2 yrs exp at upGrad; 1 required skills matched (scored 0.448)."
+  },
+  {
+    "candidate_id": "CAND_0079068",
+    "rank": 566,
+    "score": 0.44742,
+    "reasoning": "Senior Software Engineer with 5.1 yrs exp at Meesho; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0010000",
+    "rank": 567,
+    "score": 0.447286,
+    "reasoning": "AI Research Engineer with 3.2 yrs exp at Aganitha; 2 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0063851",
+    "rank": 568,
+    "score": 0.447285,
+    "reasoning": "Senior Data Engineer with 3.6 yrs exp at Swiggy; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0068709",
+    "rank": 569,
+    "score": 0.447207,
+    "reasoning": "Senior Software Engineer with 4.4 yrs exp at Nykaa; 1 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0069059",
+    "rank": 570,
+    "score": 0.44693,
+    "reasoning": "Senior Software Engineer with 6.4 yrs exp at BYJU'S; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0074303",
+    "rank": 571,
+    "score": 0.446827,
+    "reasoning": "Senior Software Engineer (ML) with 3.7 yrs exp at InMobi; 2 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0052267",
+    "rank": 572,
+    "score": 0.44672,
+    "reasoning": "Mechanical Engineer with 7.5 yrs exp at Hooli; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0051545",
+    "rank": 573,
+    "score": 0.446673,
+    "reasoning": "AI Research Engineer with 3.2 yrs exp at Flipkart; 1 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0086474",
+    "rank": 574,
+    "score": 0.446662,
+    "reasoning": "Senior Software Engineer with 6.0 yrs exp at Cognizant; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0061431",
+    "rank": 575,
+    "score": 0.446538,
+    "reasoning": "Operations Manager with 12.1 yrs exp at Wipro; 0 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0065561",
+    "rank": 576,
+    "score": 0.446516,
+    "reasoning": "Senior Software Engineer (ML) with 4.7 yrs exp at Locobuzz; 3 required skills matched (scored 0.447)."
+  },
+  {
+    "candidate_id": "CAND_0009330",
+    "rank": 577,
+    "score": 0.446424,
+    "reasoning": "Senior Software Engineer with 4.9 yrs exp at Dunder Mifflin; 1 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0087140",
+    "rank": 578,
+    "score": 0.446242,
+    "reasoning": "Senior Software Engineer with 3.2 yrs exp at Zomato; 0 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0062667",
+    "rank": 579,
+    "score": 0.446132,
+    "reasoning": "Mechanical Engineer with 5.3 yrs exp at Hooli; 0 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0048862",
+    "rank": 580,
+    "score": 0.445888,
+    "reasoning": "Senior Software Engineer (ML) with 5.7 yrs exp at Niramai; 0 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0092714",
+    "rank": 581,
+    "score": 0.44566,
+    "reasoning": "Senior Software Engineer (ML) with 4.2 yrs exp at Wysa; 1 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0093385",
+    "rank": 582,
+    "score": 0.445558,
+    "reasoning": "Operations Manager with 6.5 yrs exp at Initech; 0 required skills matched (scored 0.446)."
+  },
+  {
+    "candidate_id": "CAND_0016170",
+    "rank": 583,
+    "score": 0.445451,
+    "reasoning": "AI Research Engineer with 6.8 yrs exp at Dream11; 3 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0030459",
+    "rank": 584,
+    "score": 0.445422,
+    "reasoning": "Senior Software Engineer with 6.1 yrs exp at Mphasis; 0 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0034645",
+    "rank": 585,
+    "score": 0.445404,
+    "reasoning": "Senior Software Engineer (ML) with 3.7 yrs exp at upGrad; 1 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0071224",
+    "rank": 586,
+    "score": 0.445377,
+    "reasoning": "Senior Data Engineer with 5.6 yrs exp at Mindtree; 1 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0072218",
+    "rank": 587,
+    "score": 0.445148,
+    "reasoning": "Senior Software Engineer (ML) with 6.8 yrs exp at HCL; 2 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0098705",
+    "rank": 588,
+    "score": 0.444962,
+    "reasoning": "Mechanical Engineer with 5.5 yrs exp at Infosys; 0 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0097155",
+    "rank": 589,
+    "score": 0.444947,
+    "reasoning": "Content Writer with 7.1 yrs exp at Wipro; 0 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0044154",
+    "rank": 590,
+    "score": 0.44481,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Zomato; 2 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0010025",
+    "rank": 591,
+    "score": 0.444779,
+    "reasoning": "Senior Software Engineer with 7.1 yrs exp at Initech; 0 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0062772",
+    "rank": 592,
+    "score": 0.44475,
+    "reasoning": "Senior Software Engineer (ML) with 6.6 yrs exp at Vedantu; 1 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0008345",
+    "rank": 593,
+    "score": 0.444729,
+    "reasoning": "Senior Software Engineer with 4.9 yrs exp at Hooli; 2 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0003609",
+    "rank": 594,
+    "score": 0.444631,
+    "reasoning": "Senior Software Engineer (ML) with 6.1 yrs exp at Sarvam AI; 1 required skills matched (scored 0.445)."
+  },
+  {
+    "candidate_id": "CAND_0088438",
+    "rank": 595,
+    "score": 0.444486,
+    "reasoning": "Senior Software Engineer (ML) with 6.6 yrs exp at Saarthi.ai; 3 required skills matched (scored 0.444)."
+  },
+  {
+    "candidate_id": "CAND_0008891",
+    "rank": 596,
+    "score": 0.444476,
+    "reasoning": "Senior Software Engineer with 5.8 yrs exp at Zomato; 1 required skills matched (scored 0.444)."
+  },
+  {
+    "candidate_id": "CAND_0096722",
+    "rank": 597,
+    "score": 0.444435,
+    "reasoning": "Senior Software Engineer with 3.2 yrs exp at Tech Mahindra; 1 required skills matched (scored 0.444)."
+  },
+  {
+    "candidate_id": "CAND_0096177",
+    "rank": 598,
+    "score": 0.444337,
+    "reasoning": "Senior Software Engineer with 4.0 yrs exp at TCS; 2 required skills matched (scored 0.444)."
+  },
+  {
+    "candidate_id": "CAND_0043620",
+    "rank": 599,
+    "score": 0.444271,
+    "reasoning": "Senior Software Engineer with 3.9 yrs exp at Zomato; 0 required skills matched (scored 0.444)."
+  },
+  {
+    "candidate_id": "CAND_0052175",
+    "rank": 600,
+    "score": 0.44425,
+    "reasoning": "Mechanical Engineer with 6.7 yrs exp at Hooli; 0 required skills matched (scored 0.444)."
+  }
+]

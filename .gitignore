@@ -1,0 +1,18 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.log
+
+# Keep artifacts directory but ignore large checkpoint files
+artifacts/embeddings_partial.npy
+artifacts/candidate_ids_partial.json
+
+# Temporary scratch outputs
+test_submission.csv
+jd_text.txt
+spec_text.txt
+signals_text.txt
